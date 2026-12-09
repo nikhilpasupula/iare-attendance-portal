@@ -43,14 +43,21 @@ export async function seedInitialData(): Promise<void> {
     });
   }
 
-  // 2. Seed 929 students if empty
+  // 2. Seed 929 students if empty (batched for fast remote PostgreSQL startup)
   const studentCount = await db.queryOne<{ cnt: number }>('SELECT COUNT(*) AS cnt FROM students');
   if (!studentCount || Number(studentCount.cnt) === 0) {
     await db.transaction(async (tx) => {
-      for (const s of seedStudents) {
+      const chunkSize = 100;
+      for (let i = 0; i < seedStudents.length; i += chunkSize) {
+        const chunk = seedStudents.slice(i, i + chunkSize);
+        const placeholders = chunk.map(() => '(?, ?, ?, ?, ?, ?, ?, 1)').join(', ');
+        const params: Array<string | number> = [];
+        for (const s of chunk) {
+          params.push(s.masterSno, s.batchSno, s.rollNo, s.name, s.branch, s.patBatch, s.batch);
+        }
         await tx.exec(
-          'INSERT INTO students (master_sno, batch_sno, roll_no, name, branch, pat_batch, batch, is_active) VALUES (?, ?, ?, ?, ?, ?, ?, 1)',
-          [s.masterSno, s.batchSno, s.rollNo, s.name, s.branch, s.patBatch, s.batch]
+          `INSERT INTO students (master_sno, batch_sno, roll_no, name, branch, pat_batch, batch, is_active) VALUES ${placeholders}`,
+          params
         );
       }
     });
