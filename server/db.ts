@@ -114,13 +114,15 @@ class PostgresDb implements DbClient {
     return rows[0];
   }
 
-  async exec(sql: string, params: SqlParam[] = []): Promise<{ lastInsertId?: number; changes?: number }> {
-    let pgSql = toPgSql(sql);
+  private preparePgInsert(sql: string): string {
+    const pgSql = toPgSql(sql);
     const hasIdCol = /^\s*INSERT\s+INTO\s+(faculty_users|students|attendance_sessions|attendance_records)\b/i.test(pgSql);
     const isInsert = hasIdCol && !/\bRETURNING\b/i.test(pgSql);
-    if (isInsert) {
-      pgSql = `${pgSql} RETURNING id`;
-    }
+    return isInsert ? `${pgSql} RETURNING id` : pgSql;
+  }
+
+  async exec(sql: string, params: SqlParam[] = []): Promise<{ lastInsertId?: number; changes?: number }> {
+    const pgSql = this.preparePgInsert(sql);
     const res = await this.pool.query(pgSql, params);
     return {
       lastInsertId: res.rows?.[0]?.id ? Number(res.rows[0].id) : undefined,
@@ -134,6 +136,7 @@ class PostgresDb implements DbClient {
 
   async transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T> {
     const client = await this.pool.connect();
+    const preparePgInsert = this.preparePgInsert.bind(this);
     const txDb: DbClient = {
       dialect: 'postgres',
       query: async <R = Record<string, unknown>>(sql: string, params: SqlParam[] = []) => {
@@ -145,8 +148,12 @@ class PostgresDb implements DbClient {
         return res.rows[0] as R | undefined;
       },
       exec: async (sql: string, params: SqlParam[] = []) => {
-        const res = await client.query(toPgSql(sql), params);
-        return { changes: res.rowCount ?? 0 };
+        const pgSql = preparePgInsert(sql);
+        const res = await client.query(pgSql, params);
+        return {
+          lastInsertId: res.rows?.[0]?.id ? Number(res.rows[0].id) : undefined,
+          changes: res.rowCount ?? 0,
+        };
       },
       execRaw: async (sql: string) => {
         await client.query(sql);
@@ -245,5 +252,8 @@ export async function initSchema(): Promise<void> {
       key TEXT PRIMARY KEY,
       value TEXT NOT NULL
     );
+
+    CREATE INDEX IF NOT EXISTS idx_attendance_sessions_date_slot ON attendance_sessions (attendance_date, session_slot);
+    CREATE INDEX IF NOT EXISTS idx_attendance_records_session ON attendance_records (session_id);
   `);
 }

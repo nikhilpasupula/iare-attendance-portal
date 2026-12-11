@@ -12,6 +12,13 @@ interface SaveRecordInput {
   remarks?: string;
 }
 
+function isValidIsoDate(dateStr: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return false;
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+}
+
 attendanceRouter.post('/save', async (req, res) => {
   try {
     const batch = String(req.body?.batch ?? '').trim().toUpperCase();
@@ -19,7 +26,7 @@ attendanceRouter.post('/save', async (req, res) => {
     const sessionSlot = req.body?.sessionSlot === 'AN' ? 'AN' : 'FN';
     const records = Array.isArray(req.body?.records) ? (req.body.records as SaveRecordInput[]) : [];
 
-    if (!batch || !/^\d{4}-\d{2}-\d{2}$/.test(date) || records.length === 0) {
+    if (!batch || !isValidIsoDate(date) || records.length === 0) {
       res.status(400).json({ error: 'Batch, valid date (YYYY-MM-DD), and attendance records are required.' });
       return;
     }
@@ -32,9 +39,24 @@ attendanceRouter.post('/save', async (req, res) => {
       branch: string;
       pat_batch: string;
       batch: string;
-    }>('SELECT id, roll_no, name, branch, pat_batch, batch FROM students WHERE batch = ? AND is_active = 1', [batch]);
+    }>(
+      'SELECT id, roll_no, name, branch, pat_batch, batch FROM students WHERE batch = ? AND is_active = 1 ORDER BY batch_sno ASC, id ASC',
+      [batch]
+    );
 
-    const studentById = new Map(batchStudents.map((s) => [Number(s.id), s]));
+    if (batchStudents.length === 0) {
+      res.status(404).json({ error: `No active students found for Batch ${batch}.` });
+      return;
+    }
+
+    const incomingByStudentId = new Map<number, SaveRecordInput>();
+    for (const r of records) {
+      const sid = Number(r?.studentId);
+      if (Number.isFinite(sid) && sid > 0) {
+        incomingByStudentId.set(sid, r);
+      }
+    }
+
     const validated: Array<{
       studentId: number;
       rollNo: string;
@@ -46,13 +68,13 @@ attendanceRouter.post('/save', async (req, res) => {
       remarks: string;
     }> = [];
 
-    for (const r of records) {
-      const sid = Number(r.studentId);
-      const st = studentById.get(sid);
-      if (!st) continue;
-      if (r.status !== 'P' && r.status !== 'A') {
-        res.status(400).json({ error: `Every student must be marked Present or Absent (${st.roll_no} is unmarked).` });
-        return;
+    const unmarkedRollNos: string[] = [];
+    for (const st of batchStudents) {
+      const sid = Number(st.id);
+      const r = incomingByStudentId.get(sid);
+      if (!r || (r.status !== 'P' && r.status !== 'A')) {
+        unmarkedRollNos.push(st.roll_no);
+        continue;
       }
       validated.push({
         studentId: sid,
@@ -66,8 +88,12 @@ attendanceRouter.post('/save', async (req, res) => {
       });
     }
 
-    if (validated.length === 0) {
-      res.status(400).json({ error: 'No valid student records found for this batch.' });
+    if (unmarkedRollNos.length > 0) {
+      const preview = unmarkedRollNos.slice(0, 3).join(', ');
+      const suffix = unmarkedRollNos.length > 3 ? ` +${unmarkedRollNos.length - 3} more` : '';
+      res.status(400).json({
+        error: `Every student must be marked Present or Absent (${unmarkedRollNos.length} unmarked: ${preview}${suffix}).`,
+      });
       return;
     }
 
@@ -106,10 +132,27 @@ attendanceRouter.post('/save', async (req, res) => {
         }
       }
 
-      for (const item of validated) {
+      const chunkSize = 100;
+      for (let i = 0; i < validated.length; i += chunkSize) {
+        const chunk = validated.slice(i, i + chunkSize);
+        const placeholders = chunk.map(() => '(?, ?, ?, ?, ?, ?, ?, ?, ?)').join(', ');
+        const params: Array<string | number> = [];
+        for (const item of chunk) {
+          params.push(
+            sid,
+            item.studentId,
+            item.rollNo,
+            item.name,
+            item.branch,
+            item.patBatch,
+            item.batch,
+            item.status,
+            item.remarks
+          );
+        }
         await tx.exec(
-          'INSERT INTO attendance_records (session_id, student_id, roll_no, student_name, branch, pat_batch, batch, status, remarks) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-          [sid, item.studentId, item.rollNo, item.name, item.branch, item.patBatch, item.batch, item.status, item.remarks]
+          `INSERT INTO attendance_records (session_id, student_id, roll_no, student_name, branch, pat_batch, batch, status, remarks) VALUES ${placeholders}`,
+          params
         );
       }
 

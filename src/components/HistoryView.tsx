@@ -10,7 +10,7 @@ interface HistoryViewProps {
   onOpenBatch: (batch: string, date: string, sessionSlot: 'FN' | 'AN') => void;
 }
 
-const BATCH_OPTIONS = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4'];
+const DEFAULT_BATCH_OPTIONS = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4'];
 
 export const HistoryView: React.FC<HistoryViewProps> = ({ user, settings, onOpenBatch }) => {
   const [sessions, setSessions] = useState<AttendanceSessionSummary[]>([]);
@@ -20,6 +20,10 @@ export const HistoryView: React.FC<HistoryViewProps> = ({ user, settings, onOpen
   const [sessionFilter, setSessionFilter] = useState('');
   const [error, setError] = useState('');
   const [downloadingId, setDownloadingId] = useState<number | null>(null);
+
+  const batchOptions = Array.from(
+    new Set([...DEFAULT_BATCH_OPTIONS, ...sessions.map((s) => s.batch)])
+  );
 
   const loadHistory = async () => {
     setLoading(true);
@@ -94,7 +98,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({ user, settings, onOpen
               className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 bg-slate-50"
             >
               <option value="">All 8 Batches</option>
-              {BATCH_OPTIONS.map((b) => (
+              {batchOptions.map((b) => (
                 <option key={b} value={b}>
                   Batch {b}
                 </option>

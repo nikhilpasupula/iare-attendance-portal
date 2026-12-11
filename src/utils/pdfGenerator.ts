@@ -42,6 +42,7 @@ export function generateAttendancePdf({
   const totalCount = students.length;
   const presentCount = students.filter((s) => s.status === 'P').length;
   const absentCount = students.filter((s) => s.status === 'A').length;
+  const unmarkedCount = totalCount - presentCount - absentCount;
   const percentage = totalCount > 0 ? ((presentCount / totalCount) * 100).toFixed(1) : '0.0';
 
   const filtered =
@@ -127,8 +128,9 @@ export function generateAttendancePdf({
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.5);
   doc.setTextColor(51, 65, 85);
+  const unmarkedPart = unmarkedCount > 0 ? `   •   Unmarked: ${unmarkedCount}` : '';
   doc.text(
-    `Total Strength: ${totalCount}   •   Present: ${presentCount}   •   Absent: ${absentCount}   •   Attendance: ${percentage}%`,
+    `Total Strength: ${totalCount}   •   Present: ${presentCount}   •   Absent: ${absentCount}${unmarkedPart}   •   Attendance: ${percentage}%`,
     marginX + 4,
     y + 11.5
   );

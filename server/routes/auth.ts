@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { getDb } from '../db.ts';
-import { hashPassword, requireFacultyAuth, SESSION_COOKIE, signSession, verifyPassword } from '../auth.ts';
+import { getSessionCookieOptions, hashPassword, requireFacultyAuth, SESSION_COOKIE, signSession, verifyPassword } from '../auth.ts';
 
 export const authRouter = Router();
 
@@ -42,9 +42,7 @@ authRouter.post('/login', async (req, res) => {
     });
 
     res.cookie(SESSION_COOKIE, token, {
-      httpOnly: true,
-      sameSite: 'lax',
-      secure: process.env.NODE_ENV === 'production' && process.env.ALLOW_INSECURE_COOKIES !== 'true',
+      ...getSessionCookieOptions(),
       maxAge: 7 * 24 * 3600 * 1000,
     });
 
@@ -64,7 +62,7 @@ authRouter.post('/login', async (req, res) => {
 });
 
 authRouter.post('/logout', (_req, res) => {
-  res.clearCookie(SESSION_COOKIE);
+  res.clearCookie(SESSION_COOKIE, getSessionCookieOptions());
   res.json({ ok: true });
 });
 

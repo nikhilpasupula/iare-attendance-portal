@@ -1036,15 +1036,6 @@
   },
   {
     "masterSno": 116,
-    "batchSno": 116,
-    "rollNo": "24951A05EM",
-    "name": "GALA VISHAL KRISHNA",
-    "branch": "CSE",
-    "patBatch": "SU1",
-    "batch": "A1"
-  },
-  {
-    "masterSno": 117,
     "batchSno": 1,
     "rollNo": "24951A0507",
     "name": "ABBARLA ADARSH",
@@ -1053,7 +1044,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 118,
+    "masterSno": 117,
     "batchSno": 2,
     "rollNo": "24951A0508",
     "name": "ADEEBA BEGUM",
@@ -1062,7 +1053,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 119,
+    "masterSno": 118,
     "batchSno": 3,
     "rollNo": "24951A0513",
     "name": "KARRE AGASYA",
@@ -1071,7 +1062,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 120,
+    "masterSno": 119,
     "batchSno": 4,
     "rollNo": "24951A0515",
     "name": "AMGOTH AJAY NAYAK",
@@ -1080,7 +1071,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 121,
+    "masterSno": 120,
     "batchSno": 5,
     "rollNo": "24951A0516",
     "name": "AKANKSHA EVANGELENE MATANGI",
@@ -1089,7 +1080,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 122,
+    "masterSno": 121,
     "batchSno": 6,
     "rollNo": "24951A0519",
     "name": "MALKAPURAM AKHILA",
@@ -1098,7 +1089,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 123,
+    "masterSno": 122,
     "batchSno": 7,
     "rollNo": "24951A0525",
     "name": "NAGABATHINI AKSHAYA",
@@ -1107,7 +1098,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 124,
+    "masterSno": 123,
     "batchSno": 8,
     "rollNo": "24951A0530",
     "name": "PALAKODETI ALEKHYA KRISHNA SRI",
@@ -1116,7 +1107,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 125,
+    "masterSno": 124,
     "batchSno": 9,
     "rollNo": "24951A0541",
     "name": "LOVSHETTY APARNA",
@@ -1125,7 +1116,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 126,
+    "masterSno": 125,
     "batchSno": 10,
     "rollNo": "24951A0546",
     "name": "ARSHI FATIMA",
@@ -1134,7 +1125,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 127,
+    "masterSno": 126,
     "batchSno": 11,
     "rollNo": "24951A0552",
     "name": "ASHRITHA KANIGANTI",
@@ -1143,7 +1134,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 128,
+    "masterSno": 127,
     "batchSno": 12,
     "rollNo": "24951A0557",
     "name": "GOTTUMUKKALA BHAVANA SAI DEEPTHI",
@@ -1152,7 +1143,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 129,
+    "masterSno": 128,
     "batchSno": 13,
     "rollNo": "24951A0558",
     "name": "KANDREGULA BHAVESH",
@@ -1161,7 +1152,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 130,
+    "masterSno": 129,
     "batchSno": 14,
     "rollNo": "24951A0561",
     "name": "CHOPPARI BHAVITHA",
@@ -1170,7 +1161,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 131,
+    "masterSno": 130,
     "batchSno": 15,
     "rollNo": "24951A0571",
     "name": "VUPPALA CHARVI SREE HASINI",
@@ -1179,7 +1170,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 132,
+    "masterSno": 131,
     "batchSno": 16,
     "rollNo": "24951A0585",
     "name": "ALLADI DIVYA MANASWINI",
@@ -1188,7 +1179,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 133,
+    "masterSno": 132,
     "batchSno": 17,
     "rollNo": "24951A05A4",
     "name": "VEERLAPALLY HARIKA REDDY",
@@ -1197,7 +1188,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 134,
+    "masterSno": 133,
     "batchSno": 18,
     "rollNo": "24951A05A7",
     "name": "YENNEBOINA HARSHA DEEP",
@@ -1206,7 +1197,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 135,
+    "masterSno": 134,
     "batchSno": 19,
     "rollNo": "24951A05AC",
     "name": "SHAIK ADIL ARMAN",
@@ -1215,7 +1206,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 136,
+    "masterSno": 135,
     "batchSno": 20,
     "rollNo": "24951A05B2",
     "name": "VANGIPURAPU HARSHITHA",
@@ -1224,7 +1215,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 137,
+    "masterSno": 136,
     "batchSno": 21,
     "rollNo": "24951A05BB",
     "name": "DADAPURAM SHRAVYA",
@@ -1233,7 +1224,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 138,
+    "masterSno": 137,
     "batchSno": 22,
     "rollNo": "24951A05BC",
     "name": "MADDELA SHRAVYA",
@@ -1242,7 +1233,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 139,
+    "masterSno": 138,
     "batchSno": 23,
     "rollNo": "24951A05CY",
     "name": "AKULA TARUN KUMAR",
@@ -1251,7 +1242,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 140,
+    "masterSno": 139,
     "batchSno": 24,
     "rollNo": "24951A05D1",
     "name": "AGADDA KANTHI SIVA RAM ADITYA",
@@ -1260,7 +1251,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 141,
+    "masterSno": 140,
     "batchSno": 25,
     "rollNo": "24951A05D4",
     "name": "CHIRRA KARTHIKA",
@@ -1269,7 +1260,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 142,
+    "masterSno": 141,
     "batchSno": 26,
     "rollNo": "24951A05D9",
     "name": "THATIKONDA KAUSHIK",
@@ -1278,7 +1269,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 143,
+    "masterSno": 142,
     "batchSno": 27,
     "rollNo": "24951A05E0",
     "name": "CHERUKU KAVYA SRI",
@@ -1287,7 +1278,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 144,
+    "masterSno": 143,
     "batchSno": 28,
     "rollNo": "24951A05E9",
     "name": "B P S KRUTHI",
@@ -1296,7 +1287,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 145,
+    "masterSno": 144,
     "batchSno": 29,
     "rollNo": "24951A05F0",
     "name": "ANREDDY LAHARI",
@@ -1305,7 +1296,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 146,
+    "masterSno": 145,
     "batchSno": 30,
     "rollNo": "24951A05F2",
     "name": "DASARI LAKSHMI PHANINDRA",
@@ -1314,7 +1305,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 147,
+    "masterSno": 146,
     "batchSno": 31,
     "rollNo": "24951A05F3",
     "name": "BATTINI LAKSHMI NARAYANA GOUD",
@@ -1323,7 +1314,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 148,
+    "masterSno": 147,
     "batchSno": 32,
     "rollNo": "24951A05F6",
     "name": "RAMAGIRI LASYA DEVI",
@@ -1332,7 +1323,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 149,
+    "masterSno": 148,
     "batchSno": 33,
     "rollNo": "24951A05F9",
     "name": "SONAKAMBLE LAXMAN SIDDU",
@@ -1341,7 +1332,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 150,
+    "masterSno": 149,
     "batchSno": 34,
     "rollNo": "24951A05G2",
     "name": "NAGALAPALLI LIKHITH",
@@ -1350,7 +1341,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 151,
+    "masterSno": 150,
     "batchSno": 35,
     "rollNo": "24951A05H1",
     "name": "KOUCHIKA MAHALAXMI",
@@ -1359,7 +1350,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 152,
+    "masterSno": 151,
     "batchSno": 36,
     "rollNo": "24951A05L8",
     "name": "ADIMULAM NAGA VENKATA CHAKRIKA",
@@ -1368,7 +1359,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 153,
+    "masterSno": 152,
     "batchSno": 37,
     "rollNo": "24951A05M1",
     "name": "KOTHAPALLI NAVADEEP",
@@ -1377,7 +1368,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 154,
+    "masterSno": 153,
     "batchSno": 38,
     "rollNo": "24951A05M2",
     "name": "CHANDANAM NAVADEEP",
@@ -1386,7 +1377,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 155,
+    "masterSno": 154,
     "batchSno": 39,
     "rollNo": "24951A05M7",
     "name": "BHIMAVARAPU NAVYA SRI",
@@ -1395,7 +1386,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 156,
+    "masterSno": 155,
     "batchSno": 40,
     "rollNo": "24951A05N0",
     "name": "GOLLA NIKHIL",
@@ -1404,7 +1395,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 157,
+    "masterSno": 156,
     "batchSno": 41,
     "rollNo": "24951A05P0",
     "name": "M PALLAVI",
@@ -1413,7 +1404,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 158,
+    "masterSno": 157,
     "batchSno": 42,
     "rollNo": "24951A05P6",
     "name": "GUGGILLA POOJITHA",
@@ -1422,7 +1413,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 159,
+    "masterSno": 158,
     "batchSno": 43,
     "rollNo": "24951A05P8",
     "name": "GANTA PRAKASH",
@@ -1431,7 +1422,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 160,
+    "masterSno": 159,
     "batchSno": 44,
     "rollNo": "24951A05Q2",
     "name": "CHIRUMARRI PRANITHA SAI",
@@ -1440,7 +1431,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 161,
+    "masterSno": 160,
     "batchSno": 45,
     "rollNo": "24951A05R2",
     "name": "KOTHOJU PRIYAMANI",
@@ -1449,7 +1440,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 162,
+    "masterSno": 161,
     "batchSno": 46,
     "rollNo": "24951A05T9",
     "name": "RAYAVARAPU RDDHI",
@@ -1458,7 +1449,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 163,
+    "masterSno": 162,
     "batchSno": 47,
     "rollNo": "24951A05U0",
     "name": "LANKA RENUKA",
@@ -1467,7 +1458,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 164,
+    "masterSno": 163,
     "batchSno": 48,
     "rollNo": "24951A05U1",
     "name": "KANNIKANTI RISHIKA",
@@ -1476,7 +1467,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 165,
+    "masterSno": 164,
     "batchSno": 49,
     "rollNo": "24951A05V3",
     "name": "R RUPIKA",
@@ -1485,7 +1476,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 166,
+    "masterSno": 165,
     "batchSno": 50,
     "rollNo": "24951A05V6",
     "name": "PULLURI RUTHIK RAO",
@@ -1494,7 +1485,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 167,
+    "masterSno": 166,
     "batchSno": 51,
     "rollNo": "24951A05V7",
     "name": "YERRA SAHASRA",
@@ -1503,7 +1494,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 168,
+    "masterSno": 167,
     "batchSno": 52,
     "rollNo": "24951A05Y2",
     "name": "M SAI SUJALA",
@@ -1512,7 +1503,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 169,
+    "masterSno": 168,
     "batchSno": 53,
     "rollNo": "24951A05Z1",
     "name": "AMUJURI SAMUEL JASPER",
@@ -1521,7 +1512,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 170,
+    "masterSno": 169,
     "batchSno": 54,
     "rollNo": "24951A05Z8",
     "name": "KOTTE SARIKA",
@@ -1530,7 +1521,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 171,
+    "masterSno": 170,
     "batchSno": 55,
     "rollNo": "24951A05Z9",
     "name": "NELAKURTHI SATHVIKA",
@@ -1539,7 +1530,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 172,
+    "masterSno": 171,
     "batchSno": 56,
     "rollNo": "25955A0508",
     "name": "PUNNAPUREDDY HARIVENKATA SAI",
@@ -1548,7 +1539,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 173,
+    "masterSno": 172,
     "batchSno": 57,
     "rollNo": "25955A0513",
     "name": "ALLEM LAXMI SAHITHI",
@@ -1557,7 +1548,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 174,
+    "masterSno": 173,
     "batchSno": 58,
     "rollNo": "25955A0515",
     "name": "TOTA MANIVARDHAN",
@@ -1566,7 +1557,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 175,
+    "masterSno": 174,
     "batchSno": 59,
     "rollNo": "25955A0530",
     "name": "BODAKUNTA SAI PRASHANTH",
@@ -1575,7 +1566,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 176,
+    "masterSno": 175,
     "batchSno": 60,
     "rollNo": "24951A0547",
     "name": "ARSHIYA JABEEN",
@@ -1584,7 +1575,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 177,
+    "masterSno": 176,
     "batchSno": 61,
     "rollNo": "24951A6603",
     "name": "BODDU ABHILASH",
@@ -1593,7 +1584,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 178,
+    "masterSno": 177,
     "batchSno": 62,
     "rollNo": "24951A6608",
     "name": "BORUGADDA ADITYA VARDHAN",
@@ -1602,7 +1593,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 179,
+    "masterSno": 178,
     "batchSno": 63,
     "rollNo": "24951A6616",
     "name": "KUSANGI ANAND GOUD",
@@ -1611,7 +1602,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 180,
+    "masterSno": 179,
     "batchSno": 64,
     "rollNo": "24951A6618",
     "name": "ALKACHENU ARAVNIDH",
@@ -1620,7 +1611,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 181,
+    "masterSno": 180,
     "batchSno": 65,
     "rollNo": "24951A6644",
     "name": "SRIMAN PARAVASTU GODHA BHUVANA KEERTHI",
@@ -1629,7 +1620,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 182,
+    "masterSno": 181,
     "batchSno": 66,
     "rollNo": "24951A6660",
     "name": "RAMIREDDY JAHNAVI",
@@ -1638,7 +1629,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 183,
+    "masterSno": 182,
     "batchSno": 67,
     "rollNo": "24951A6661",
     "name": "DEEKONDA JASHWANTH",
@@ -1647,7 +1638,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 184,
+    "masterSno": 183,
     "batchSno": 68,
     "rollNo": "24951A6663",
     "name": "PONNEKANTI JAYACHANDRA VENKATA SAI",
@@ -1656,7 +1647,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 185,
+    "masterSno": 184,
     "batchSno": 69,
     "rollNo": "24951A6667",
     "name": "NULA JOGESHWAR",
@@ -1665,7 +1656,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 186,
+    "masterSno": 185,
     "batchSno": 70,
     "rollNo": "24951A6685",
     "name": "T LALITHYA MADHURI",
@@ -1674,7 +1665,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 187,
+    "masterSno": 186,
     "batchSno": 71,
     "rollNo": "24951A6698",
     "name": "KAVIDA MANOJ KUMAR",
@@ -1683,7 +1674,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 188,
+    "masterSno": 187,
     "batchSno": 72,
     "rollNo": "24951A66A0",
     "name": "MAYANK THOTA",
@@ -1692,7 +1683,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 189,
+    "masterSno": 188,
     "batchSno": 73,
     "rollNo": "24951A66A1",
     "name": "MD MUSKAN",
@@ -1701,7 +1692,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 190,
+    "masterSno": 189,
     "batchSno": 74,
     "rollNo": "24951A66A4",
     "name": "MOHAMMAD ABU BAQUAR SIDDIQ",
@@ -1710,7 +1701,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 191,
+    "masterSno": 190,
     "batchSno": 75,
     "rollNo": "24951A66A5",
     "name": "MOHAMMAD SUHANA",
@@ -1719,7 +1710,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 192,
+    "masterSno": 191,
     "batchSno": 76,
     "rollNo": "24951A66B0",
     "name": "K N S NAINITHA VARMA",
@@ -1728,7 +1719,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 193,
+    "masterSno": 192,
     "batchSno": 77,
     "rollNo": "24951A66B1",
     "name": "SHERI NANDHAN RAJ",
@@ -1737,7 +1728,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 194,
+    "masterSno": 193,
     "batchSno": 78,
     "rollNo": "24951A66B7",
     "name": "GUMMULA NEHAL",
@@ -1746,7 +1737,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 195,
+    "masterSno": 194,
     "batchSno": 79,
     "rollNo": "24951A66C5",
     "name": "SOMSHETTY NIRUP",
@@ -1755,7 +1746,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 196,
+    "masterSno": 195,
     "batchSno": 80,
     "rollNo": "24951A66D9",
     "name": "DASARI PRAVALLIKA",
@@ -1764,7 +1755,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 197,
+    "masterSno": 196,
     "batchSno": 81,
     "rollNo": "24951A66E0",
     "name": "BASHAPAGA PRAVEEN",
@@ -1773,7 +1764,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 198,
+    "masterSno": 197,
     "batchSno": 82,
     "rollNo": "24951A66E1",
     "name": "SONGA PRIYANKA",
@@ -1782,7 +1773,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 199,
+    "masterSno": 198,
     "batchSno": 83,
     "rollNo": "24951A66E2",
     "name": "MALOTH PRUDHVIDER NAIK",
@@ -1791,7 +1782,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 200,
+    "masterSno": 199,
     "batchSno": 84,
     "rollNo": "24951A66E9",
     "name": "POCHU RASHMITHA",
@@ -1800,7 +1791,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 201,
+    "masterSno": 200,
     "batchSno": 85,
     "rollNo": "24951A66F0",
     "name": "RATHOD SACHIN",
@@ -1809,7 +1800,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 202,
+    "masterSno": 201,
     "batchSno": 86,
     "rollNo": "24951A66F8",
     "name": "KOTRA RISHITHA",
@@ -1818,7 +1809,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 203,
+    "masterSno": 202,
     "batchSno": 87,
     "rollNo": "24951A66G2",
     "name": "NALLURI RUSHALI",
@@ -1827,7 +1818,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 204,
+    "masterSno": 203,
     "batchSno": 88,
     "rollNo": "24951A66H0",
     "name": "BATTU SAI AKHIL",
@@ -1836,7 +1827,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 205,
+    "masterSno": 204,
     "batchSno": 89,
     "rollNo": "24951A66H2",
     "name": "DUDAM SAIJYOTHI",
@@ -1845,7 +1836,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 206,
+    "masterSno": 205,
     "batchSno": 90,
     "rollNo": "24951A66H9",
     "name": "MATHADI SAKETH",
@@ -1854,7 +1845,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 207,
+    "masterSno": 206,
     "batchSno": 91,
     "rollNo": "24951A66J1",
     "name": "DHATRIKA SANJANA",
@@ -1863,7 +1854,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 208,
+    "masterSno": 207,
     "batchSno": 92,
     "rollNo": "24951A66K8",
     "name": "VELLANKI SHASHANK",
@@ -1872,7 +1863,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 209,
+    "masterSno": 208,
     "batchSno": 93,
     "rollNo": "24951A66K9",
     "name": "PATHI SHASHIDHAR",
@@ -1881,7 +1872,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 210,
+    "masterSno": 209,
     "batchSno": 94,
     "rollNo": "24951A66M6",
     "name": "SABBELLA SREEVYASA",
@@ -1890,7 +1881,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 211,
+    "masterSno": 210,
     "batchSno": 95,
     "rollNo": "24951A66N1",
     "name": "MERUGUMALA SRI KRISHNA",
@@ -1899,7 +1890,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 212,
+    "masterSno": 211,
     "batchSno": 96,
     "rollNo": "24951A66N6",
     "name": "TATA SURYA SAI PRANAV",
@@ -1908,7 +1899,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 213,
+    "masterSno": 212,
     "batchSno": 97,
     "rollNo": "24951A66P0",
     "name": "PODILAPU THANUSRI",
@@ -1917,7 +1908,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 214,
+    "masterSno": 213,
     "batchSno": 98,
     "rollNo": "24951A66P3",
     "name": "KANCHARLA THEJENDRA",
@@ -1926,7 +1917,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 215,
+    "masterSno": 214,
     "batchSno": 99,
     "rollNo": "24951A66Q9",
     "name": "VISHWANADHULA VISHAL",
@@ -1935,7 +1926,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 216,
+    "masterSno": 215,
     "batchSno": 100,
     "rollNo": "24951A66R2",
     "name": "KURAPATI VRUSHALI",
@@ -1944,7 +1935,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 217,
+    "masterSno": 216,
     "batchSno": 101,
     "rollNo": "25955A6601",
     "name": "TANAM ADITHYA",
@@ -1953,7 +1944,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 218,
+    "masterSno": 217,
     "batchSno": 102,
     "rollNo": "25955A6609",
     "name": "DASARI LEKHYA LAKSHMI KALYANI",
@@ -1962,7 +1953,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 219,
+    "masterSno": 218,
     "batchSno": 103,
     "rollNo": "25955A6611",
     "name": "BAJA MAHESH",
@@ -1971,7 +1962,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 220,
+    "masterSno": 219,
     "batchSno": 104,
     "rollNo": "25955A6612",
     "name": "GUMMALA NIKHITHA",
@@ -1980,7 +1971,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 221,
+    "masterSno": 220,
     "batchSno": 105,
     "rollNo": "25955A6613",
     "name": "KARE PAVAN KUMAR",
@@ -1989,7 +1980,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 222,
+    "masterSno": 221,
     "batchSno": 106,
     "rollNo": "25955A6614",
     "name": "PISARI POOJA",
@@ -1998,7 +1989,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 223,
+    "masterSno": 222,
     "batchSno": 107,
     "rollNo": "25955A6616",
     "name": "BANDI RAJESH",
@@ -2007,7 +1998,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 224,
+    "masterSno": 223,
     "batchSno": 108,
     "rollNo": "24951A6736",
     "name": "MUSUNURI NAGA SURYA AKHIL",
@@ -2016,7 +2007,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 225,
+    "masterSno": 224,
     "batchSno": 109,
     "rollNo": "24951A0401",
     "name": "ARUMALLA AASRITHA",
@@ -2025,7 +2016,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 226,
+    "masterSno": 225,
     "batchSno": 110,
     "rollNo": "24951A0407",
     "name": "SURYADEVARA ANUSRI",
@@ -2034,7 +2025,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 227,
+    "masterSno": 226,
     "batchSno": 111,
     "rollNo": "24951A0410",
     "name": "NEELA ARCHANA",
@@ -2043,7 +2034,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 228,
+    "masterSno": 227,
     "batchSno": 112,
     "rollNo": "24951A0424",
     "name": "PERUMALLA BRAHMANI",
@@ -2052,7 +2043,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 229,
+    "masterSno": 228,
     "batchSno": 113,
     "rollNo": "24951A0429",
     "name": "KOLUVULA DHARANI",
@@ -2061,7 +2052,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 230,
+    "masterSno": 229,
     "batchSno": 114,
     "rollNo": "24951A0442",
     "name": "CHATTI KEERTHANA",
@@ -2070,7 +2061,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 231,
+    "masterSno": 230,
     "batchSno": 115,
     "rollNo": "24951A0444",
     "name": "BUDDE KEERTHI",
@@ -2079,7 +2070,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 232,
+    "masterSno": 231,
     "batchSno": 116,
     "rollNo": "24951A0454",
     "name": "MOHAMMED REHAN",
@@ -2088,7 +2079,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 233,
+    "masterSno": 232,
     "batchSno": 117,
     "rollNo": "24951A04C2",
     "name": "BANDA YASHASWINI",
@@ -2097,7 +2088,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 234,
+    "masterSno": 233,
     "batchSno": 118,
     "rollNo": "25955A0401",
     "name": "NALLAVARI BHARGAVI",
@@ -2106,7 +2097,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 235,
+    "masterSno": 234,
     "batchSno": 119,
     "rollNo": "25955A0402",
     "name": "GOLLAPALLI DHAKINESWARI",
@@ -2115,7 +2106,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 236,
+    "masterSno": 235,
     "batchSno": 120,
     "rollNo": "25955A0403",
     "name": "JYOTHI",
@@ -2124,7 +2115,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 237,
+    "masterSno": 236,
     "batchSno": 121,
     "rollNo": "25955A0405",
     "name": "JYOTHI KUMARI JHA",
@@ -2133,7 +2124,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 238,
+    "masterSno": 237,
     "batchSno": 122,
     "rollNo": "24951A0414",
     "name": "AMMADIPALLY ASRIKA REDDY",
@@ -2142,7 +2133,7 @@
     "batch": "A2"
   },
   {
-    "masterSno": 239,
+    "masterSno": 238,
     "batchSno": 1,
     "rollNo": "24951A6701",
     "name": "AVVARU AASLESHA MADHURI",
@@ -2151,7 +2142,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 240,
+    "masterSno": 239,
     "batchSno": 2,
     "rollNo": "24951A6706",
     "name": "GUNUGURTHI AKHIL REDDY",
@@ -2160,7 +2151,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 241,
+    "masterSno": 240,
     "batchSno": 3,
     "rollNo": "24951A6707",
     "name": "GUNDA AKSHAYA",
@@ -2169,7 +2160,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 242,
+    "masterSno": 241,
     "batchSno": 4,
     "rollNo": "24951A6708",
     "name": "CHINTHAKUNTLA BHARATH",
@@ -2178,7 +2169,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 243,
+    "masterSno": 242,
     "batchSno": 5,
     "rollNo": "24951A6709",
     "name": "VEGESHNA BHARGAVA SANTHOSH VARMA",
@@ -2187,7 +2178,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 244,
+    "masterSno": 243,
     "batchSno": 6,
     "rollNo": "24951A6710",
     "name": "SEELAM CHANDRAHAS",
@@ -2196,7 +2187,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 245,
+    "masterSno": 244,
     "batchSno": 7,
     "rollNo": "24951A6716",
     "name": "JULURI HARINI SRI",
@@ -2205,7 +2196,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 246,
+    "masterSno": 245,
     "batchSno": 8,
     "rollNo": "24951A6723",
     "name": "BODA KALYANI",
@@ -2214,7 +2205,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 247,
+    "masterSno": 246,
     "batchSno": 9,
     "rollNo": "24951A6725",
     "name": "MARUPADAGA KARTHIK",
@@ -2223,7 +2214,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 248,
+    "masterSno": 247,
     "batchSno": 10,
     "rollNo": "24951A6730",
     "name": "MALLARAPU MADHURI",
@@ -2232,7 +2223,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 249,
+    "masterSno": 248,
     "batchSno": 11,
     "rollNo": "24951A6731",
     "name": "PARSHI MANI KRISHNA",
@@ -2241,7 +2232,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 250,
+    "masterSno": 249,
     "batchSno": 12,
     "rollNo": "24951A6733",
     "name": "VELPULA MANOJ",
@@ -2250,7 +2241,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 251,
+    "masterSno": 250,
     "batchSno": 13,
     "rollNo": "24951A6744",
     "name": "LONE PRAVALI",
@@ -2259,7 +2250,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 252,
+    "masterSno": 251,
     "batchSno": 14,
     "rollNo": "24951A6755",
     "name": "PARAMKUSHAM VAISHNAVI",
@@ -2268,7 +2259,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 253,
+    "masterSno": 252,
     "batchSno": 15,
     "rollNo": "24951A6756",
     "name": "SULTHAN VAISHNAVI",
@@ -2277,7 +2268,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 254,
+    "masterSno": 253,
     "batchSno": 16,
     "rollNo": "24951A6758",
     "name": "RAJAMAHENDRAVARAPU VEERA RAMA KARTHIKEYA",
@@ -2286,7 +2277,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 255,
+    "masterSno": 254,
     "batchSno": 17,
     "rollNo": "24951A6764",
     "name": "BHUPATHIRAJU YUVA TEJASWINI",
@@ -2295,7 +2286,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 256,
+    "masterSno": 255,
     "batchSno": 18,
     "rollNo": "25955A6701",
     "name": "MD AKHIL PASHA",
@@ -2304,7 +2295,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 257,
+    "masterSno": 256,
     "batchSno": 19,
     "rollNo": "25955A6702",
     "name": "G DIVYA",
@@ -2313,7 +2304,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 258,
+    "masterSno": 257,
     "batchSno": 20,
     "rollNo": "25955A6704",
     "name": "SHAIK FAIZAN",
@@ -2322,7 +2313,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 259,
+    "masterSno": 258,
     "batchSno": 21,
     "rollNo": "24951A0409",
     "name": "ANUSHA VENUGOPAL",
@@ -2331,7 +2322,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 260,
+    "masterSno": 259,
     "batchSno": 22,
     "rollNo": "24951A0411",
     "name": "JANGAM ASHISH",
@@ -2340,7 +2331,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 261,
+    "masterSno": 260,
     "batchSno": 23,
     "rollNo": "24951A0412",
     "name": "DODLA ASHWIN",
@@ -2349,7 +2340,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 262,
+    "masterSno": 261,
     "batchSno": 24,
     "rollNo": "24951A0423",
     "name": "GUNTAKA BLESSY",
@@ -2358,7 +2349,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 263,
+    "masterSno": 262,
     "batchSno": 25,
     "rollNo": "24951A0432",
     "name": "SAMBANGI GAYATRI KASTURI",
@@ -2367,7 +2358,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 264,
+    "masterSno": 263,
     "batchSno": 26,
     "rollNo": "24951A0434",
     "name": "AVULA HARINI",
@@ -2376,7 +2367,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 265,
+    "masterSno": 264,
     "batchSno": 27,
     "rollNo": "24951A0438",
     "name": "VEERLA HARSHITHA",
@@ -2385,7 +2376,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 266,
+    "masterSno": 265,
     "batchSno": 28,
     "rollNo": "24951A0446",
     "name": "LAKSHMI KAMESWARI MOUKTIKA MANTRAVADI",
@@ -2394,7 +2385,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 267,
+    "masterSno": 266,
     "batchSno": 29,
     "rollNo": "24951A0451",
     "name": "METTA RITHESH",
@@ -2403,7 +2394,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 268,
+    "masterSno": 267,
     "batchSno": 30,
     "rollNo": "24951A0455",
     "name": "KATTA MOUMITHA REDDY",
@@ -2412,7 +2403,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 269,
+    "masterSno": 268,
     "batchSno": 31,
     "rollNo": "24951A0461",
     "name": "TADAKA PADMINI",
@@ -2421,7 +2412,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 270,
+    "masterSno": 269,
     "batchSno": 32,
     "rollNo": "24951A0462",
     "name": "GAJJELA PRABHAS",
@@ -2430,7 +2421,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 271,
+    "masterSno": 270,
     "batchSno": 33,
     "rollNo": "24951A0482",
     "name": "GANGONI SAHITHYA",
@@ -2439,7 +2430,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 272,
+    "masterSno": 271,
     "batchSno": 34,
     "rollNo": "24951A0497",
     "name": "BHUKYA SREESHANTH",
@@ -2448,7 +2439,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 273,
+    "masterSno": 272,
     "batchSno": 35,
     "rollNo": "24951A1202",
     "name": "MYNENI AASRITHA SREE SAI",
@@ -2457,7 +2448,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 274,
+    "masterSno": 273,
     "batchSno": 36,
     "rollNo": "24951A1204",
     "name": "VADJE ADITI",
@@ -2466,7 +2457,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 275,
+    "masterSno": 274,
     "batchSno": 37,
     "rollNo": "24951A1206",
     "name": "YAMSANI AKSHITH",
@@ -2475,7 +2466,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 276,
+    "masterSno": 275,
     "batchSno": 38,
     "rollNo": "24951A1208",
     "name": "SINGIREDDY ANIKETH REDDY",
@@ -2484,7 +2475,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 277,
+    "masterSno": 276,
     "batchSno": 39,
     "rollNo": "24951A1211",
     "name": "ANJALI TIWARI",
@@ -2493,7 +2484,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 278,
+    "masterSno": 277,
     "batchSno": 40,
     "rollNo": "24951A1212",
     "name": "ANURADHA KAWLE",
@@ -2502,7 +2493,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 279,
+    "masterSno": 278,
     "batchSno": 41,
     "rollNo": "24951A1214",
     "name": "SHEELAM APURUPACHANDU",
@@ -2511,7 +2502,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 280,
+    "masterSno": 279,
     "batchSno": 42,
     "rollNo": "24951A1220",
     "name": "ALLUMALLA CHARITHA SREE",
@@ -2520,7 +2511,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 281,
+    "masterSno": 280,
     "batchSno": 43,
     "rollNo": "24951A1224",
     "name": "POTLACHERUVU GOUTHAM",
@@ -2529,7 +2520,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 282,
+    "masterSno": 281,
     "batchSno": 44,
     "rollNo": "24951A1230",
     "name": "KOPPISETTY HARINI",
@@ -2538,7 +2529,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 283,
+    "masterSno": 282,
     "batchSno": 45,
     "rollNo": "24951A1232",
     "name": "BALIJAGUDEM HARSHAVARDHAN",
@@ -2547,7 +2538,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 284,
+    "masterSno": 283,
     "batchSno": 46,
     "rollNo": "24951A1241",
     "name": "PEDDAPATLOLLA KIRAN MAI",
@@ -2556,7 +2547,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 285,
+    "masterSno": 284,
     "batchSno": 47,
     "rollNo": "24951A1250",
     "name": "KURAPATI MANISHA",
@@ -2565,7 +2556,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 286,
+    "masterSno": 285,
     "batchSno": 48,
     "rollNo": "24951A1252",
     "name": "MOHD IBRAHIM",
@@ -2574,7 +2565,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 287,
+    "masterSno": 286,
     "batchSno": 49,
     "rollNo": "24951A1253",
     "name": "ARVA MOKSHAGNA RAO",
@@ -2583,7 +2574,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 288,
+    "masterSno": 287,
     "batchSno": 50,
     "rollNo": "24951A1254",
     "name": "MUSKAN BEGUM",
@@ -2592,7 +2583,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 289,
+    "masterSno": 288,
     "batchSno": 51,
     "rollNo": "24951A1255",
     "name": "GUJJA NAVADEEP",
@@ -2601,7 +2592,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 290,
+    "masterSno": 289,
     "batchSno": 52,
     "rollNo": "24951A1260",
     "name": "MENDEM NISHITHA",
@@ -2610,7 +2601,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 291,
+    "masterSno": 290,
     "batchSno": 53,
     "rollNo": "24951A1261",
     "name": "PIYUSH JHA",
@@ -2619,7 +2610,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 292,
+    "masterSno": 291,
     "batchSno": 54,
     "rollNo": "24951A1262",
     "name": "PRANAV KIRAN REDDY PALLEY",
@@ -2628,7 +2619,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 293,
+    "masterSno": 292,
     "batchSno": 55,
     "rollNo": "24951A1265",
     "name": "THEERDHALA PRATHYUSHA",
@@ -2637,7 +2628,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 294,
+    "masterSno": 293,
     "batchSno": 56,
     "rollNo": "24951A1273",
     "name": "PATLOLLA RESHEKA",
@@ -2646,7 +2637,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 295,
+    "masterSno": 294,
     "batchSno": 57,
     "rollNo": "24951A1277",
     "name": "DONTHULA ROSHINI",
@@ -2655,7 +2646,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 296,
+    "masterSno": 295,
     "batchSno": 58,
     "rollNo": "24951A1279",
     "name": "CHOWDULA RUPA GAYATRI",
@@ -2664,7 +2655,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 297,
+    "masterSno": 296,
     "batchSno": 59,
     "rollNo": "24951A1281",
     "name": "KOLIPAKA SAHITHI",
@@ -2673,7 +2664,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 298,
+    "masterSno": 297,
     "batchSno": 60,
     "rollNo": "24951A1283",
     "name": "MARA SAI DEEP",
@@ -2682,7 +2673,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 299,
+    "masterSno": 298,
     "batchSno": 61,
     "rollNo": "24951A1287",
     "name": "YENKATHALA SAI TEJA",
@@ -2691,7 +2682,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 300,
+    "masterSno": 299,
     "batchSno": 62,
     "rollNo": "24951A1288",
     "name": "RONTE SAI VYSHNAVI",
@@ -2700,7 +2691,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 301,
+    "masterSno": 300,
     "batchSno": 63,
     "rollNo": "24951A1289",
     "name": "DIGUVA SARVAJEETH KUMAR",
@@ -2709,7 +2700,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 302,
+    "masterSno": 301,
     "batchSno": 64,
     "rollNo": "24951A1291",
     "name": "YELIMELA SATHVI",
@@ -2718,7 +2709,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 303,
+    "masterSno": 302,
     "batchSno": 65,
     "rollNo": "24951A1293",
     "name": "BODGAM SATHWIKA",
@@ -2727,7 +2718,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 304,
+    "masterSno": 303,
     "batchSno": 66,
     "rollNo": "24951A1294",
     "name": "RANGISETTI SATYA VARSHINI",
@@ -2736,7 +2727,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 305,
+    "masterSno": 304,
     "batchSno": 67,
     "rollNo": "24951A1295",
     "name": "MEKALA SHARANYA",
@@ -2745,7 +2736,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 306,
+    "masterSno": 305,
     "batchSno": 68,
     "rollNo": "24951A1296",
     "name": "EYYA SHARUN",
@@ -2754,7 +2745,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 307,
+    "masterSno": 306,
     "batchSno": 69,
     "rollNo": "24951A1297",
     "name": "SAJJANAPU SHRAVYA",
@@ -2763,7 +2754,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 308,
+    "masterSno": 307,
     "batchSno": 70,
     "rollNo": "24951A1298",
     "name": "CHINTHAKINDI SHREE RAM",
@@ -2772,7 +2763,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 309,
+    "masterSno": 308,
     "batchSno": 71,
     "rollNo": "24951A12A5",
     "name": "ANUGANTI SPANDHANA",
@@ -2781,7 +2772,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 310,
+    "masterSno": 309,
     "batchSno": 72,
     "rollNo": "24951A12A7",
     "name": "SRI ARYAN NADIPELLY",
@@ -2790,7 +2781,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 311,
+    "masterSno": 310,
     "batchSno": 73,
     "rollNo": "24951A12A8",
     "name": "M SRIDHANYA REDDY",
@@ -2799,7 +2790,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 312,
+    "masterSno": 311,
     "batchSno": 74,
     "rollNo": "24951A12A9",
     "name": "INGURTHI SRIHARI",
@@ -2808,7 +2799,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 313,
+    "masterSno": 312,
     "batchSno": 75,
     "rollNo": "24951A12B0",
     "name": "BODDU SRIKAR",
@@ -2817,7 +2808,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 314,
+    "masterSno": 313,
     "batchSno": 76,
     "rollNo": "24951A12B1",
     "name": "BANTU SRINIDHI",
@@ -2826,7 +2817,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 315,
+    "masterSno": 314,
     "batchSno": 77,
     "rollNo": "24951A12B3",
     "name": "TUNGAPALLI SRUJANA",
@@ -2835,7 +2826,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 316,
+    "masterSno": 315,
     "batchSno": 78,
     "rollNo": "24951A12B5",
     "name": "BOGEM SUSHMA",
@@ -2844,7 +2835,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 317,
+    "masterSno": 316,
     "batchSno": 79,
     "rollNo": "24951A12B7",
     "name": "KAMBHAMPATI UDAY KIRAN",
@@ -2853,7 +2844,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 318,
+    "masterSno": 317,
     "batchSno": 80,
     "rollNo": "24951A12C0",
     "name": "RUPAN VAISHNAVI",
@@ -2862,7 +2853,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 319,
+    "masterSno": 318,
     "batchSno": 81,
     "rollNo": "24951A12C1",
     "name": "KATAKAM VENKATA NAGA SWAROOPA BHAVYASREE",
@@ -2871,7 +2862,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 320,
+    "masterSno": 319,
     "batchSno": 82,
     "rollNo": "24951A12C8",
     "name": "ZAVIA ISRA",
@@ -2880,7 +2871,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 321,
+    "masterSno": 320,
     "batchSno": 83,
     "rollNo": "25955A1202",
     "name": "KIKKARA JONUS",
@@ -2889,7 +2880,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 322,
+    "masterSno": 321,
     "batchSno": 84,
     "rollNo": "25955A1203",
     "name": "DONTHULA MADHU",
@@ -2898,7 +2889,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 323,
+    "masterSno": 322,
     "batchSno": 85,
     "rollNo": "25955A1204",
     "name": "BODDULA POOJA",
@@ -2907,7 +2898,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 324,
+    "masterSno": 323,
     "batchSno": 86,
     "rollNo": "25955A1206",
     "name": "VALABOJU RAGHAVA",
@@ -2916,7 +2907,7 @@
     "batch": "A3"
   },
   {
-    "masterSno": 325,
+    "masterSno": 324,
     "batchSno": 1,
     "rollNo": "24951A0506",
     "name": "DYARANGULA ABHINAY",
@@ -2925,7 +2916,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 326,
+    "masterSno": 325,
     "batchSno": 2,
     "rollNo": "24951A0509",
     "name": "BAIPOTU ADINARAYANA ASHISH",
@@ -2934,7 +2925,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 327,
+    "masterSno": 326,
     "batchSno": 3,
     "rollNo": "24951A0510",
     "name": "ADITHYA UBALE",
@@ -2943,7 +2934,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 328,
+    "masterSno": 327,
     "batchSno": 4,
     "rollNo": "24951A0529",
     "name": "JOGINIPELLY AKSHITH RAO",
@@ -2952,7 +2943,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 329,
+    "masterSno": 328,
     "batchSno": 5,
     "rollNo": "24951A0531",
     "name": "TALASILA ALEKYA",
@@ -2961,7 +2952,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 330,
+    "masterSno": 329,
     "batchSno": 6,
     "rollNo": "24951A0534",
     "name": "KORADA AMITH",
@@ -2970,7 +2961,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 331,
+    "masterSno": 330,
     "batchSno": 7,
     "rollNo": "24951A0540",
     "name": "J ANUSHKA",
@@ -2979,7 +2970,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 332,
+    "masterSno": 331,
     "batchSno": 8,
     "rollNo": "24951A0543",
     "name": "ALASYAM ARCHANA SOWMYA",
@@ -2988,7 +2979,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 333,
+    "masterSno": 332,
     "batchSno": 9,
     "rollNo": "24951A0544",
     "name": "BILLE ARJUN RAMPAL",
@@ -2997,7 +2988,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 334,
+    "masterSno": 333,
     "batchSno": 10,
     "rollNo": "24951A0559",
     "name": "PAYYAULA BHAVGNA",
@@ -3006,7 +2997,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 335,
+    "masterSno": 334,
     "batchSno": 11,
     "rollNo": "24951A0562",
     "name": "KOLLI BHUVANESWARI",
@@ -3015,7 +3006,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 336,
+    "masterSno": 335,
     "batchSno": 12,
     "rollNo": "24951A0567",
     "name": "THANDRA CHAITHRA SRI",
@@ -3024,7 +3015,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 337,
+    "masterSno": 336,
     "batchSno": 13,
     "rollNo": "24951A0573",
     "name": "SAREDDY CHIRANJEEVA REDDY",
@@ -3033,7 +3024,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 338,
+    "masterSno": 337,
     "batchSno": 14,
     "rollNo": "24951A0577",
     "name": "KARNE DEEPIKA",
@@ -3042,7 +3033,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 339,
+    "masterSno": 338,
     "batchSno": 15,
     "rollNo": "24951A0582",
     "name": "NANDALA DHEEKSHITHA",
@@ -3051,7 +3042,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 340,
+    "masterSno": 339,
     "batchSno": 16,
     "rollNo": "24951A0586",
     "name": "VEMULA DON RUDRA PRATAP SRINATH",
@@ -3060,7 +3051,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 341,
+    "masterSno": 340,
     "batchSno": 17,
     "rollNo": "24951A0587",
     "name": "YEDDULA DURGA SIVANI",
@@ -3069,7 +3060,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 342,
+    "masterSno": 341,
     "batchSno": 18,
     "rollNo": "24951A0589",
     "name": "LUKALAPU GANESH",
@@ -3078,7 +3069,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 343,
+    "masterSno": 342,
     "batchSno": 19,
     "rollNo": "24951A0592",
     "name": "SOMEPALLI GAYATRI",
@@ -3087,7 +3078,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 344,
+    "masterSno": 343,
     "batchSno": 20,
     "rollNo": "24951A0596",
     "name": "SINGAMSETTY GOPIKA SRI",
@@ -3096,7 +3087,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 345,
+    "masterSno": 344,
     "batchSno": 21,
     "rollNo": "24951A05A1",
     "name": "BOLLE GREESHMIKA",
@@ -3105,7 +3096,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 346,
+    "masterSno": 345,
     "batchSno": 22,
     "rollNo": "24951A05A2",
     "name": "GUJJULA HANITH REDDY",
@@ -3114,7 +3105,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 347,
+    "masterSno": 346,
     "batchSno": 23,
     "rollNo": "24951A05A5",
     "name": "BODDOJU HARI KRISHNA",
@@ -3123,7 +3114,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 348,
+    "masterSno": 347,
     "batchSno": 24,
     "rollNo": "24951A05A8",
     "name": "CHILAKALA HARSHAVARDHAN REDDY",
@@ -3132,7 +3123,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 349,
+    "masterSno": 348,
     "batchSno": 25,
     "rollNo": "24951A05AM",
     "name": "E SHANMUKHA GOUD",
@@ -3141,7 +3132,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 350,
+    "masterSno": 349,
     "batchSno": 26,
     "rollNo": "24951A05AN",
     "name": "GADDALA SHANMUKH SAI",
@@ -3150,7 +3141,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 351,
+    "masterSno": 350,
     "batchSno": 27,
     "rollNo": "24951A05AP",
     "name": "VEMULA SHARVANI",
@@ -3159,7 +3150,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 352,
+    "masterSno": 351,
     "batchSno": 28,
     "rollNo": "24951A05AV",
     "name": "KOTRA SHEAVYASREE",
@@ -3168,7 +3159,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 353,
+    "masterSno": 352,
     "batchSno": 29,
     "rollNo": "24951A05AZ",
     "name": "BANDARI SHIVASAI",
@@ -3177,7 +3168,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 354,
+    "masterSno": 353,
     "batchSno": 30,
     "rollNo": "24951A05B1",
     "name": "KAMBALAPALLY HARSHITH",
@@ -3186,7 +3177,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 355,
+    "masterSno": 354,
     "batchSno": 31,
     "rollNo": "24951A05B3",
     "name": "MYSARLA HARSHITH",
@@ -3195,7 +3186,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 356,
+    "masterSno": 355,
     "batchSno": 32,
     "rollNo": "24951A05B4",
     "name": "MARYALA HASINI",
@@ -3204,7 +3195,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 357,
+    "masterSno": 356,
     "batchSno": 33,
     "rollNo": "24951A05B6",
     "name": "RAMDASU HEMA SANTHOSH",
@@ -3213,7 +3204,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 358,
+    "masterSno": 357,
     "batchSno": 34,
     "rollNo": "24951A05B8",
     "name": "REDDAM HEMANTH REDDY",
@@ -3222,7 +3213,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 359,
+    "masterSno": 358,
     "batchSno": 35,
     "rollNo": "24951A05BA",
     "name": "SHIVA SHARAN VARIKOTI",
@@ -3231,7 +3222,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 360,
+    "masterSno": 359,
     "batchSno": 36,
     "rollNo": "24951A05BE",
     "name": "NAGDHAR SHRUTHI",
@@ -3240,7 +3231,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 361,
+    "masterSno": 360,
     "batchSno": 37,
     "rollNo": "24951A05BM",
     "name": "BEJUGAM SIRI",
@@ -3249,7 +3240,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 362,
+    "masterSno": 361,
     "batchSno": 38,
     "rollNo": "24951A05BQ",
     "name": "SIRISHA NETI",
@@ -3258,7 +3249,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 363,
+    "masterSno": 362,
     "batchSno": 39,
     "rollNo": "24951A05BR",
     "name": "SITA SHRADDHA SHIVARAJ",
@@ -3267,7 +3258,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 364,
+    "masterSno": 363,
     "batchSno": 40,
     "rollNo": "24951A05BV",
     "name": "MANDUMULA SOWMYA",
@@ -3276,7 +3267,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 365,
+    "masterSno": 364,
     "batchSno": 41,
     "rollNo": "24951A05BZ",
     "name": "CHEVITI SREE VAISHNAVI",
@@ -3285,7 +3276,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 366,
+    "masterSno": 365,
     "batchSno": 42,
     "rollNo": "24951A05C2",
     "name": "MUTHAREDDY HUTHASHAN REDDY",
@@ -3294,7 +3285,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 367,
+    "masterSno": 366,
     "batchSno": 43,
     "rollNo": "24951A05C3",
     "name": "MANTHAN JAISWAL",
@@ -3303,7 +3294,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 368,
+    "masterSno": 367,
     "batchSno": 44,
     "rollNo": "24951A05C5",
     "name": "MUDDULURU JASWANTH",
@@ -3312,7 +3303,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 369,
+    "masterSno": 368,
     "batchSno": 45,
     "rollNo": "24951A05C6",
     "name": "K JAYALAXMI",
@@ -3321,7 +3312,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 370,
+    "masterSno": 369,
     "batchSno": 46,
     "rollNo": "24951A05C8",
     "name": "SANAPA JYOSHNA",
@@ -3330,7 +3321,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 371,
+    "masterSno": 370,
     "batchSno": 47,
     "rollNo": "24951A05CC",
     "name": "KUNETI SRI KRUTHA",
@@ -3339,7 +3330,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 372,
+    "masterSno": 371,
     "batchSno": 48,
     "rollNo": "24951A05CE",
     "name": "SHEELAM SRINAVYA",
@@ -3348,7 +3339,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 373,
+    "masterSno": 372,
     "batchSno": 49,
     "rollNo": "24951A05CJ",
     "name": "MANIKONDA SRI SRAVYA",
@@ -3357,7 +3348,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 374,
+    "masterSno": 373,
     "batchSno": 50,
     "rollNo": "24951A05CL",
     "name": "ARISA SRIVIDYA",
@@ -3366,7 +3357,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 375,
+    "masterSno": 374,
     "batchSno": 51,
     "rollNo": "24951A05CN",
     "name": "PADAGALLA SRUJAN RAJ",
@@ -3375,7 +3366,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 376,
+    "masterSno": 375,
     "batchSno": 52,
     "rollNo": "24951A05CR",
     "name": "KOMPALLI SUMA",
@@ -3384,7 +3375,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 377,
+    "masterSno": 376,
     "batchSno": 53,
     "rollNo": "24951A05CX",
     "name": "GUNDLA TANVE",
@@ -3393,7 +3384,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 378,
+    "masterSno": 377,
     "batchSno": 54,
     "rollNo": "24951A05DA",
     "name": "PILLI TEJASWI",
@@ -3402,7 +3393,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 379,
+    "masterSno": 378,
     "batchSno": 55,
     "rollNo": "24951A05DB",
     "name": "GEEDIPALLY TEJASWI REDDY",
@@ -3411,7 +3402,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 380,
+    "masterSno": 379,
     "batchSno": 56,
     "rollNo": "24951A05DC",
     "name": "ADDAGIRI THARUN",
@@ -3420,7 +3411,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 381,
+    "masterSno": 380,
     "batchSno": 57,
     "rollNo": "24951A05DD",
     "name": "KOTHAKAPU THEERTHA REDDY",
@@ -3429,7 +3420,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 382,
+    "masterSno": 381,
     "batchSno": 58,
     "rollNo": "24951A05DG",
     "name": "NAGALAPELLI UMA MAHESH",
@@ -3438,7 +3429,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 383,
+    "masterSno": 382,
     "batchSno": 59,
     "rollNo": "24951A05DJ",
     "name": "UMME AFEEFA KOUNAIN",
@@ -3447,7 +3438,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 384,
+    "masterSno": 383,
     "batchSno": 60,
     "rollNo": "24951A05DK",
     "name": "UNNATI YANKATESH KANISHETTY",
@@ -3456,7 +3447,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 385,
+    "masterSno": 384,
     "batchSno": 61,
     "rollNo": "24951A05DM",
     "name": "PULIMAMIDI VAISHNAVI",
@@ -3465,7 +3456,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 386,
+    "masterSno": 385,
     "batchSno": 62,
     "rollNo": "24951A05DP",
     "name": "PATTIPAKA VAISHNAVI",
@@ -3474,7 +3465,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 387,
+    "masterSno": 386,
     "batchSno": 63,
     "rollNo": "24951A05DT",
     "name": "ASIREDDY VARSHINI",
@@ -3483,7 +3474,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 388,
+    "masterSno": 387,
     "batchSno": 64,
     "rollNo": "24951A05DU",
     "name": "VARSHINI THUMMILLA",
@@ -3492,7 +3483,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 389,
+    "masterSno": 388,
     "batchSno": 65,
     "rollNo": "24951A05DV",
     "name": "BANDLA VARSHITHA",
@@ -3501,7 +3492,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 390,
+    "masterSno": 389,
     "batchSno": 66,
     "rollNo": "24951A05DW",
     "name": "PALLE VARSHITHA",
@@ -3510,7 +3501,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 391,
+    "masterSno": 390,
     "batchSno": 67,
     "rollNo": "24951A05DY",
     "name": "RAPOLU VARSHITH",
@@ -3519,7 +3510,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 392,
+    "masterSno": 391,
     "batchSno": 68,
     "rollNo": "24951A05E5",
     "name": "KAMISETTY KRISHNA TEJA",
@@ -3528,7 +3519,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 393,
+    "masterSno": 392,
     "batchSno": 69,
     "rollNo": "24951A05E6",
     "name": "PARSHEWAR KRISHNACHAITHANYA",
@@ -3537,7 +3528,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 394,
+    "masterSno": 393,
     "batchSno": 70,
     "rollNo": "24951A05E7",
     "name": "THIRUNAGARI KRISHNA SAKETH",
@@ -3546,7 +3537,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 395,
+    "masterSno": 394,
     "batchSno": 71,
     "rollNo": "24951A05EB",
     "name": "CHINIMILLI VEDAVATHY",
@@ -3555,7 +3546,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 396,
+    "masterSno": 395,
     "batchSno": 72,
     "rollNo": "24951A05ER",
     "name": "VEERABATHINI VISHWA TEJA",
@@ -3564,7 +3555,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 397,
+    "masterSno": 396,
     "batchSno": 73,
     "rollNo": "24951A05EU",
     "name": "REDDY YAGNA SREE",
@@ -3573,7 +3564,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 398,
+    "masterSno": 397,
     "batchSno": 74,
     "rollNo": "24951A05EV",
     "name": "ALUMURU YAMINI",
@@ -3582,7 +3573,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 399,
+    "masterSno": 398,
     "batchSno": 75,
     "rollNo": "24951A05EW",
     "name": "GADIPUDI YAMINI",
@@ -3591,7 +3582,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 400,
+    "masterSno": 399,
     "batchSno": 76,
     "rollNo": "24951A05F1",
     "name": "LAKSHMAN CHOWDARY",
@@ -3600,7 +3591,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 401,
+    "masterSno": 400,
     "batchSno": 77,
     "rollNo": "24951A05FB",
     "name": "GURRAPU YESHASHVI",
@@ -3609,7 +3600,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 402,
+    "masterSno": 401,
     "batchSno": 78,
     "rollNo": "24951A05FH",
     "name": "GADDAM ANIKSHA",
@@ -3618,7 +3609,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 403,
+    "masterSno": 402,
     "batchSno": 79,
     "rollNo": "24951A05FW",
     "name": "VEERAMALLA HARSHITHA",
@@ -3627,7 +3618,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 404,
+    "masterSno": 403,
     "batchSno": 80,
     "rollNo": "24951A05G9",
     "name": "THOGITI MADHUMITHA",
@@ -3636,7 +3627,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 405,
+    "masterSno": 404,
     "batchSno": 81,
     "rollNo": "24951A05GN",
     "name": "HAINIKAA REDDY GADDAM",
@@ -3645,7 +3636,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 406,
+    "masterSno": 405,
     "batchSno": 82,
     "rollNo": "24951A05GY",
     "name": "VUTHPALA SHRI THANVITHA",
@@ -3654,7 +3645,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 407,
+    "masterSno": 406,
     "batchSno": 83,
     "rollNo": "24951A05H0",
     "name": "DAMARAPALLY MADHURIMA REDDY",
@@ -3663,7 +3654,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 408,
+    "masterSno": 407,
     "batchSno": 84,
     "rollNo": "24951A05H2",
     "name": "CHERVIRALA MAHESHWARI",
@@ -3672,7 +3663,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 409,
+    "masterSno": 408,
     "batchSno": 85,
     "rollNo": "24951A05H7",
     "name": "GONNU MANASA",
@@ -3681,7 +3672,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 410,
+    "masterSno": 409,
     "batchSno": 86,
     "rollNo": "24951A05H9",
     "name": "THURAPATI MANEESH RAJ",
@@ -3690,7 +3681,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 411,
+    "masterSno": 410,
     "batchSno": 87,
     "rollNo": "24951A05J5",
     "name": "MANOGNA KOTHAPALLI",
@@ -3699,7 +3690,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 412,
+    "masterSno": 411,
     "batchSno": 88,
     "rollNo": "24951A05J8",
     "name": "MUDDASANI MARUTHI",
@@ -3708,7 +3699,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 413,
+    "masterSno": 412,
     "batchSno": 89,
     "rollNo": "24951A05K0",
     "name": "THAKKALLAPELLI MEGHANA",
@@ -3717,7 +3708,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 414,
+    "masterSno": 413,
     "batchSno": 90,
     "rollNo": "24951A05K5",
     "name": "MOHAMMED ABDUL MALIK",
@@ -3726,7 +3717,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 415,
+    "masterSno": 414,
     "batchSno": 91,
     "rollNo": "24951A05K6",
     "name": "MOHAMMED HAMZA ALI",
@@ -3735,7 +3726,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 416,
+    "masterSno": 415,
     "batchSno": 92,
     "rollNo": "24951A05L2",
     "name": "CHATLA MOKSHITH",
@@ -3744,7 +3735,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 417,
+    "masterSno": 416,
     "batchSno": 93,
     "rollNo": "24951A05M8",
     "name": "ANANTAM NEERAJ SAI PREETAM",
@@ -3753,7 +3744,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 418,
+    "masterSno": 417,
     "batchSno": 94,
     "rollNo": "24951A05M9",
     "name": "NEERUDU NIHARIKA",
@@ -3762,7 +3753,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 419,
+    "masterSno": 418,
     "batchSno": 95,
     "rollNo": "24951A05Q0",
     "name": "NAGIDI PRANAVI SUDHA",
@@ -3771,7 +3762,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 420,
+    "masterSno": 419,
     "batchSno": 96,
     "rollNo": "24951A05Q4",
     "name": "GUGULOTH PRASAD",
@@ -3780,7 +3771,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 421,
+    "masterSno": 420,
     "batchSno": 97,
     "rollNo": "24951A05Q5",
     "name": "RAGIMANU PRASANTH",
@@ -3789,7 +3780,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 422,
+    "masterSno": 421,
     "batchSno": 98,
     "rollNo": "24951A05Q6",
     "name": "POLICHERLA PRATHIBHA",
@@ -3798,7 +3789,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 423,
+    "masterSno": 422,
     "batchSno": 99,
     "rollNo": "24951A05Q7",
     "name": "SAJJALA PRAVALIKA",
@@ -3807,7 +3798,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 424,
+    "masterSno": 423,
     "batchSno": 100,
     "rollNo": "24951A05R5",
     "name": "PATNAMOLLA RAGHAVENDAR REDDY",
@@ -3816,7 +3807,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 425,
+    "masterSno": 424,
     "batchSno": 101,
     "rollNo": "24951A05Z4",
     "name": "JAJJARU SANJAY NATHAN",
@@ -3825,7 +3816,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 426,
+    "masterSno": 425,
     "batchSno": 102,
     "rollNo": "25955A0534",
     "name": "KASHAVENA SHIRISHA",
@@ -3834,7 +3825,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 427,
+    "masterSno": 426,
     "batchSno": 103,
     "rollNo": "24951A05Y1",
     "name": "SALLARAM SAI SRUJAN REDDY",
@@ -3843,7 +3834,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 428,
+    "masterSno": 427,
     "batchSno": 104,
     "rollNo": "24951A05R7",
     "name": "TIYYAGURA RAHUL REDDY",
@@ -3852,7 +3843,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 429,
+    "masterSno": 428,
     "batchSno": 105,
     "rollNo": "24951A05V5",
     "name": "PANUGANTI RUSHIK PRASAD",
@@ -3861,7 +3852,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 430,
+    "masterSno": 429,
     "batchSno": 106,
     "rollNo": "24951A05EH",
     "name": "SINGARAPU VINAY KUMAR",
@@ -3870,7 +3861,7 @@
     "batch": "A4"
   },
   {
-    "masterSno": 431,
+    "masterSno": 430,
     "batchSno": 1,
     "rollNo": "24951A0501",
     "name": "KOTHA AAKANKSHA",
@@ -3879,7 +3870,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 432,
+    "masterSno": 431,
     "batchSno": 2,
     "rollNo": "24951A0511",
     "name": "ADITYA SWAROOP SOUDAGAR",
@@ -3888,7 +3879,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 433,
+    "masterSno": 432,
     "batchSno": 3,
     "rollNo": "24951A0512",
     "name": "TALAKOKKULA ADITYA",
@@ -3897,7 +3888,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 434,
+    "masterSno": 433,
     "batchSno": 4,
     "rollNo": "24951A0521",
     "name": "MANGAPURAM AKSHARA",
@@ -3906,7 +3897,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 435,
+    "masterSno": 434,
     "batchSno": 5,
     "rollNo": "24951A0523",
     "name": "PANJALA AKSHAY KUMAR",
@@ -3915,7 +3906,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 436,
+    "masterSno": 435,
     "batchSno": 6,
     "rollNo": "24951A0524",
     "name": "MUDRAGADA AKSHAYA SRIJA",
@@ -3924,7 +3915,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 437,
+    "masterSno": 436,
     "batchSno": 7,
     "rollNo": "24951A0527",
     "name": "KANDI AKSHAY",
@@ -3933,7 +3924,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 438,
+    "masterSno": 437,
     "batchSno": 8,
     "rollNo": "24951A0528",
     "name": "TALAMALA AKSHITH",
@@ -3942,7 +3933,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 439,
+    "masterSno": 438,
     "batchSno": 9,
     "rollNo": "24951A0532",
     "name": "KATTELA ALEKYA",
@@ -3951,7 +3942,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 440,
+    "masterSno": 439,
     "batchSno": 10,
     "rollNo": "24951A0537",
     "name": "MADDIRALA ANJALI",
@@ -3960,7 +3951,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 441,
+    "masterSno": 440,
     "batchSno": 11,
     "rollNo": "24951A0548",
     "name": "REKHALA ARUNA",
@@ -3969,7 +3960,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 442,
+    "masterSno": 441,
     "batchSno": 12,
     "rollNo": "24951A0554",
     "name": "K ASHWITHA",
@@ -3978,7 +3969,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 443,
+    "masterSno": 442,
     "batchSno": 13,
     "rollNo": "24951A0555",
     "name": "CHINNABOINA BHARATH",
@@ -3987,7 +3978,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 444,
+    "masterSno": 443,
     "batchSno": 14,
     "rollNo": "24951A0556",
     "name": "KANDURI BHARGAV",
@@ -3996,7 +3987,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 445,
+    "masterSno": 444,
     "batchSno": 15,
     "rollNo": "24951A0563",
     "name": "NENAVATH BINDHULATHA",
@@ -4005,7 +3996,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 446,
+    "masterSno": 445,
     "batchSno": 16,
     "rollNo": "24951A0566",
     "name": "THATI KONDA CHAITANYA PRASAD",
@@ -4014,7 +4005,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 447,
+    "masterSno": 446,
     "batchSno": 17,
     "rollNo": "24951A0569",
     "name": "KOMATLA CHARAN HARSHA REDDY",
@@ -4023,7 +4014,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 448,
+    "masterSno": 447,
     "batchSno": 18,
     "rollNo": "24951A0570",
     "name": "MUDUNURI CHARUNYA RAM NIVAS VARMA",
@@ -4032,7 +4023,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 449,
+    "masterSno": 448,
     "batchSno": 19,
     "rollNo": "24951A0578",
     "name": "P DEV KASYAP",
@@ -4041,7 +4032,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 450,
+    "masterSno": 449,
     "batchSno": 20,
     "rollNo": "24951A0580",
     "name": "G DEVENDER GOUD",
@@ -4050,7 +4041,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 451,
+    "masterSno": 450,
     "batchSno": 21,
     "rollNo": "24951A0581",
     "name": "SUKASI DHANUSH",
@@ -4059,7 +4050,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 452,
+    "masterSno": 451,
     "batchSno": 22,
     "rollNo": "24951A0583",
     "name": "V DHIRAJ KUMAR",
@@ -4068,7 +4059,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 453,
+    "masterSno": 452,
     "batchSno": 23,
     "rollNo": "24951A0584",
     "name": "KUNTA DINESH REDDY",
@@ -4077,7 +4068,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 454,
+    "masterSno": 453,
     "batchSno": 24,
     "rollNo": "24951A0590",
     "name": "VASAMSETTI GANESH",
@@ -4086,7 +4077,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 455,
+    "masterSno": 454,
     "batchSno": 25,
     "rollNo": "24951A0598",
     "name": "GOWTHAM BAPU THORAT",
@@ -4095,7 +4086,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 456,
+    "masterSno": 455,
     "batchSno": 26,
     "rollNo": "24951A05A3",
     "name": "PAGADALA HARI JAGAN",
@@ -4104,7 +4095,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 457,
+    "masterSno": 456,
     "batchSno": 27,
     "rollNo": "24951A05A9",
     "name": "MADDULA HARSHINI REDDY",
@@ -4113,7 +4104,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 458,
+    "masterSno": 457,
     "batchSno": 28,
     "rollNo": "24951A05AB",
     "name": "LAVUDYA SATHWIK",
@@ -4122,7 +4113,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 459,
+    "masterSno": 458,
     "batchSno": 29,
     "rollNo": "24951A05AD",
     "name": "SHAIK AMEER KHWAZA",
@@ -4131,7 +4122,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 460,
+    "masterSno": 459,
     "batchSno": 30,
     "rollNo": "24951A05AH",
     "name": "SHAIK TUBA TANVEER",
@@ -4140,7 +4131,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 461,
+    "masterSno": 460,
     "batchSno": 31,
     "rollNo": "24951A05AQ",
     "name": "GUNREDDY SHASHANK REDDY",
@@ -4149,7 +4140,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 462,
+    "masterSno": 461,
     "batchSno": 32,
     "rollNo": "24951A05AR",
     "name": "JAKARAM SHASHIKANTH",
@@ -4158,7 +4149,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 463,
+    "masterSno": 462,
     "batchSno": 33,
     "rollNo": "24951A05AX",
     "name": "KOTRA SHIVANI",
@@ -4167,7 +4158,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 464,
+    "masterSno": 463,
     "batchSno": 34,
     "rollNo": "24951A05AY",
     "name": "PATHKI SHIVANKITH",
@@ -4176,7 +4167,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 465,
+    "masterSno": 464,
     "batchSno": 35,
     "rollNo": "24951A05B0",
     "name": "BITLA HARSHINI",
@@ -4185,7 +4176,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 466,
+    "masterSno": 465,
     "batchSno": 36,
     "rollNo": "24951A05BD",
     "name": "NELANOOTHULA SHRAVYA",
@@ -4194,7 +4185,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 467,
+    "masterSno": 466,
     "batchSno": 37,
     "rollNo": "24951A05BF",
     "name": "YATAKARI SHRUTHI",
@@ -4203,7 +4194,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 468,
+    "masterSno": 467,
     "batchSno": 38,
     "rollNo": "24951A05BG",
     "name": "AMPOLU SHYAM SRI",
@@ -4212,7 +4203,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 469,
+    "masterSno": 468,
     "batchSno": 39,
     "rollNo": "24951A05BH",
     "name": "LAVUDYA SIDDHARTHA NAYAK",
@@ -4221,7 +4212,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 470,
+    "masterSno": 469,
     "batchSno": 40,
     "rollNo": "24951A05BJ",
     "name": "NENAVATH SIDDHARTH SINGH RATHOD",
@@ -4230,7 +4221,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 471,
+    "masterSno": 470,
     "batchSno": 41,
     "rollNo": "24951A05BK",
     "name": "MUSHAM SINDHUJA",
@@ -4239,7 +4230,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 472,
+    "masterSno": 471,
     "batchSno": 42,
     "rollNo": "24951A05BL",
     "name": "SINDHUSHA KODALI",
@@ -4248,7 +4239,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 473,
+    "masterSno": 472,
     "batchSno": 43,
     "rollNo": "24951A05BN",
     "name": "SIRI CHANDANA GADDAM",
@@ -4257,7 +4248,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 474,
+    "masterSno": 473,
     "batchSno": 44,
     "rollNo": "24951A05BP",
     "name": "PURMA SIRI",
@@ -4266,7 +4257,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 475,
+    "masterSno": 474,
     "batchSno": 45,
     "rollNo": "24951A05BT",
     "name": "PAYYAVULA SMITHA",
@@ -4275,7 +4266,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 476,
+    "masterSno": 475,
     "batchSno": 46,
     "rollNo": "24951A05BU",
     "name": "SUNKARA SNEHITHA",
@@ -4284,7 +4275,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 477,
+    "masterSno": 476,
     "batchSno": 47,
     "rollNo": "24951A05BX",
     "name": "NUTHAKKI SRAVYA",
@@ -4293,7 +4284,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 478,
+    "masterSno": 477,
     "batchSno": 48,
     "rollNo": "24951A05C4",
     "name": "INDUKURI JANAKI RAMA NAGA SIDDHARTHA VARMA",
@@ -4302,7 +4293,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 479,
+    "masterSno": 478,
     "batchSno": 49,
     "rollNo": "24951A05C9",
     "name": "BODI JYOTHI",
@@ -4311,7 +4302,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 480,
+    "masterSno": 479,
     "batchSno": 50,
     "rollNo": "24951A05CB",
     "name": "AITABATULA SRIDHAR",
@@ -4320,7 +4311,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 481,
+    "masterSno": 480,
     "batchSno": 51,
     "rollNo": "24951A05CD",
     "name": "CHAKILAM SRINATH",
@@ -4329,7 +4320,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 482,
+    "masterSno": 481,
     "batchSno": 52,
     "rollNo": "24951A05CF",
     "name": "SRINIDHI KOSURU",
@@ -4338,7 +4329,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 483,
+    "masterSno": 482,
     "batchSno": 53,
     "rollNo": "24951A05CG",
     "name": "NEMMANI SRISHANK",
@@ -4347,7 +4338,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 484,
+    "masterSno": 483,
     "batchSno": 54,
     "rollNo": "24951A05CH",
     "name": "NENAVATH SRISHANTH",
@@ -4356,7 +4347,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 485,
+    "masterSno": 484,
     "batchSno": 55,
     "rollNo": "24951A05CK",
     "name": "SHERLA SRIVASTAVA",
@@ -4365,7 +4356,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 486,
+    "masterSno": 485,
     "batchSno": 56,
     "rollNo": "24951A05CM",
     "name": "TADAKAPALLY SRI VINYA",
@@ -4374,7 +4365,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 487,
+    "masterSno": 486,
     "batchSno": 57,
     "rollNo": "24951A05CT",
     "name": "MADIRE SUMITH KUMAR",
@@ -4383,7 +4374,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 488,
+    "masterSno": 487,
     "batchSno": 58,
     "rollNo": "24951A05CV",
     "name": "ANKAR SUNNIHITH",
@@ -4392,7 +4383,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 489,
+    "masterSno": 488,
     "batchSno": 59,
     "rollNo": "24951A05CW",
     "name": "GANJI SUSHANTH",
@@ -4401,7 +4392,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 490,
+    "masterSno": 489,
     "batchSno": 60,
     "rollNo": "24951A05D0",
     "name": "KANHAIYA KUMAR",
@@ -4410,7 +4401,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 491,
+    "masterSno": 490,
     "batchSno": 61,
     "rollNo": "24951A05D3",
     "name": "PATHLOTH KARTHIK",
@@ -4419,7 +4410,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 492,
+    "masterSno": 491,
     "batchSno": 62,
     "rollNo": "24951A05D7",
     "name": "HANMANNAGARI KARTHIK REDDY",
@@ -4428,7 +4419,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 493,
+    "masterSno": 492,
     "batchSno": 63,
     "rollNo": "24951A05DE",
     "name": "AZMEERA UDAY",
@@ -4437,7 +4428,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 494,
+    "masterSno": 493,
     "batchSno": 64,
     "rollNo": "24951A05DH",
     "name": "PAPABATTINI UMESHCHANDRA",
@@ -4446,7 +4437,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 495,
+    "masterSno": 494,
     "batchSno": 65,
     "rollNo": "24951A05DL",
     "name": "KURMMA VAISHNAVI",
@@ -4455,7 +4446,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 496,
+    "masterSno": 495,
     "batchSno": 66,
     "rollNo": "24951A05DR",
     "name": "P VARDHINI",
@@ -4464,7 +4455,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 497,
+    "masterSno": 496,
     "batchSno": 67,
     "rollNo": "24951A05DZ",
     "name": "VANAPARTHI VARSHITH",
@@ -4473,7 +4464,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 498,
+    "masterSno": 497,
     "batchSno": 68,
     "rollNo": "24951A05E2",
     "name": "KHANA PATRO",
@@ -4482,7 +4473,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 499,
+    "masterSno": 498,
     "batchSno": 69,
     "rollNo": "24951A05E3",
     "name": "KHUSHI SOLANKI",
@@ -4491,7 +4482,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 500,
+    "masterSno": 499,
     "batchSno": 70,
     "rollNo": "24951A05E8",
     "name": "MEKALA KRITHIKA",
@@ -4500,7 +4491,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 501,
+    "masterSno": 500,
     "batchSno": 71,
     "rollNo": "24951A05EA",
     "name": "KUSUMA VARUN KUMAR",
@@ -4509,7 +4500,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 502,
+    "masterSno": 501,
     "batchSno": 72,
     "rollNo": "24951A05EC",
     "name": "GANDHI VEEKSHITHA",
@@ -4518,7 +4509,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 503,
+    "masterSno": 502,
     "batchSno": 73,
     "rollNo": "24951A05ED",
     "name": "GURRAM VENKATA SAI CHETAN",
@@ -4527,7 +4518,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 504,
+    "masterSno": 503,
     "batchSno": 74,
     "rollNo": "24951A05EE",
     "name": "BOYA VENKATESH",
@@ -4536,7 +4527,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 505,
+    "masterSno": 504,
     "batchSno": 75,
     "rollNo": "24951A05GD",
     "name": "DONTHIREDDY LOKESHWAR REDDY",
@@ -4545,7 +4536,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 506,
+    "masterSno": 505,
     "batchSno": 76,
     "rollNo": "24951A05H6",
     "name": "ADDAGATLA MANAS",
@@ -4554,7 +4545,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 507,
+    "masterSno": 506,
     "batchSno": 77,
     "rollNo": "24951A05HH",
     "name": "MANDA DHEERAJ YADAV",
@@ -4563,7 +4554,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 508,
+    "masterSno": 507,
     "batchSno": 78,
     "rollNo": "24951A05T4",
     "name": "SANAPA RASHMITHA",
@@ -4572,7 +4563,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 509,
+    "masterSno": 508,
     "batchSno": 79,
     "rollNo": "24951A05T6",
     "name": "RAVI ARUN",
@@ -4581,7 +4572,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 510,
+    "masterSno": 509,
     "batchSno": 80,
     "rollNo": "24951A05U9",
     "name": "PATTELA ROHIT",
@@ -4590,7 +4581,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 511,
+    "masterSno": 510,
     "batchSno": 81,
     "rollNo": "24951A05V2",
     "name": "PATEL RUHEENA",
@@ -4599,7 +4590,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 512,
+    "masterSno": 511,
     "batchSno": 82,
     "rollNo": "24951A05V8",
     "name": "TADISINA SAI AKSHAY REDDY",
@@ -4608,7 +4599,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 513,
+    "masterSno": 512,
     "batchSno": 83,
     "rollNo": "24951A05W0",
     "name": "SHETPALLY SAI ASHVITH REDDY",
@@ -4617,7 +4608,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 514,
+    "masterSno": 513,
     "batchSno": 84,
     "rollNo": "24951A05W1",
     "name": "TELLA SAI DHATRI",
@@ -4626,7 +4617,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 515,
+    "masterSno": 514,
     "batchSno": 85,
     "rollNo": "24951A05W7",
     "name": "PAIDIPELLY SAI SHISHIR",
@@ -4635,7 +4626,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 516,
+    "masterSno": 515,
     "batchSno": 86,
     "rollNo": "24951A05W9",
     "name": "KOPPULA SAI AKSHITH",
@@ -4644,7 +4635,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 517,
+    "masterSno": 516,
     "batchSno": 87,
     "rollNo": "24951A05X5",
     "name": "THUMKUNTA SAINATH REDDY",
@@ -4653,7 +4644,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 518,
+    "masterSno": 517,
     "batchSno": 88,
     "rollNo": "24951A05X6",
     "name": "SAI NIPUN MATRI",
@@ -4662,7 +4653,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 519,
+    "masterSno": 518,
     "batchSno": 89,
     "rollNo": "24951A05Y3",
     "name": "SAI VANSHIKA ETHALAPAKA",
@@ -4671,7 +4662,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 520,
+    "masterSno": 519,
     "batchSno": 90,
     "rollNo": "24951A05Y7",
     "name": "ABBARAJU SAKETH",
@@ -4680,7 +4671,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 521,
+    "masterSno": 520,
     "batchSno": 91,
     "rollNo": "24951A05Z3",
     "name": "SOMISHETTI SANJANA",
@@ -4689,7 +4680,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 522,
+    "masterSno": 521,
     "batchSno": 92,
     "rollNo": "25955A0502",
     "name": "DHYAGARI AMULYA",
@@ -4698,7 +4689,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 523,
+    "masterSno": 522,
     "batchSno": 93,
     "rollNo": "25955A0510",
     "name": "SANTHAPURI HARSHITHA",
@@ -4707,7 +4698,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 524,
+    "masterSno": 523,
     "batchSno": 94,
     "rollNo": "25955A0517",
     "name": "CHILUKURI NAGARAJU",
@@ -4716,7 +4707,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 525,
+    "masterSno": 524,
     "batchSno": 95,
     "rollNo": "25955A0521",
     "name": "ADEPU NITHIN",
@@ -4725,7 +4716,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 526,
+    "masterSno": 525,
     "batchSno": 96,
     "rollNo": "25955A0522",
     "name": "GANDHAM OHM",
@@ -4734,7 +4725,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 527,
+    "masterSno": 526,
     "batchSno": 97,
     "rollNo": "25955A0544",
     "name": "NAGARGOJE UTTAM",
@@ -4743,7 +4734,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 528,
+    "masterSno": 527,
     "batchSno": 98,
     "rollNo": "25955A0545",
     "name": "CHILUVERU VAIDEHI",
@@ -4752,7 +4743,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 529,
+    "masterSno": 528,
     "batchSno": 99,
     "rollNo": "25955A0546",
     "name": "PANJALA VARALAXMI",
@@ -4761,7 +4752,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 530,
+    "masterSno": 529,
     "batchSno": 100,
     "rollNo": "24951A05FN",
     "name": "CH ASHRITA",
@@ -4770,7 +4761,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 531,
+    "masterSno": 530,
     "batchSno": 101,
     "rollNo": "25955A0548",
     "name": "KAMMARI VISHNU TEJA",
@@ -4779,7 +4770,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 532,
+    "masterSno": 531,
     "batchSno": 102,
     "rollNo": "24951A05GJ",
     "name": "MOHAMMED NUMAN HUSSAIN",
@@ -4788,7 +4779,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 533,
+    "masterSno": 532,
     "batchSno": 103,
     "rollNo": "24951A05J0",
     "name": "VADYALA MAHINDRA",
@@ -4797,7 +4788,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 534,
+    "masterSno": 533,
     "batchSno": 104,
     "rollNo": "24951A05Z0",
     "name": "DRONADULA SAMSIDHA STEVIE",
@@ -4806,7 +4797,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 535,
+    "masterSno": 534,
     "batchSno": 105,
     "rollNo": "24951A05G4",
     "name": "BADAVATH LOKESH",
@@ -4815,7 +4806,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 536,
+    "masterSno": 535,
     "batchSno": 106,
     "rollNo": "24951A66L7",
     "name": "JAMPALA SHREYAS",
@@ -4824,7 +4815,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 537,
+    "masterSno": 536,
     "batchSno": 107,
     "rollNo": "24951A66M9",
     "name": "GUMADALA SRI CHARAN GOUD",
@@ -4833,7 +4824,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 538,
+    "masterSno": 537,
     "batchSno": 108,
     "rollNo": "24951A66Q2",
     "name": "TAMMISETTY VENKATA SAI KUMAR",
@@ -4842,7 +4833,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 539,
+    "masterSno": 538,
     "batchSno": 109,
     "rollNo": "24951A66Q6",
     "name": "AAKULA VINAY KUMAR",
@@ -4851,7 +4842,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 540,
+    "masterSno": 539,
     "batchSno": 110,
     "rollNo": "24951A66Q8",
     "name": "VISHAL REDDY TAMMA",
@@ -4860,7 +4851,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 541,
+    "masterSno": 540,
     "batchSno": 111,
     "rollNo": "24951A66N7",
     "name": "YEPURI SUSHVIKA",
@@ -4869,7 +4860,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 542,
+    "masterSno": 541,
     "batchSno": 112,
     "rollNo": "24951A66M8",
     "name": "KANCHIRAJU SRICHARAN SIDDARTHA",
@@ -4878,7 +4869,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 543,
+    "masterSno": 542,
     "batchSno": 113,
     "rollNo": "24951A66R1",
     "name": "KOMMINENI VIVEK",
@@ -4887,7 +4878,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 544,
+    "masterSno": 543,
     "batchSno": 114,
     "rollNo": "24951A66P7",
     "name": "KEESARI VAMSI KRISHNA REDDY",
@@ -4896,7 +4887,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 545,
+    "masterSno": 544,
     "batchSno": 115,
     "rollNo": "24951A66P1",
     "name": "N THARUN",
@@ -4905,7 +4896,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 546,
+    "masterSno": 545,
     "batchSno": 116,
     "rollNo": "23951A66M4",
     "name": "DUMMALA SONIC PRASANNA PAUL",
@@ -4914,7 +4905,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 547,
+    "masterSno": 546,
     "batchSno": 117,
     "rollNo": "24951A6739",
     "name": "THIRUMALASETTI NAVYA SRI",
@@ -4923,7 +4914,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 548,
+    "masterSno": 547,
     "batchSno": 118,
     "rollNo": "24951A0403",
     "name": "BOLLU ADITHYA",
@@ -4932,7 +4923,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 549,
+    "masterSno": 548,
     "batchSno": 119,
     "rollNo": "24951A0415",
     "name": "TOLDI AVADUTH",
@@ -4941,7 +4932,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 550,
+    "masterSno": 549,
     "batchSno": 120,
     "rollNo": "24951A0426",
     "name": "BATTULA CHETHAN REDDY",
@@ -4950,7 +4941,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 551,
+    "masterSno": 550,
     "batchSno": 121,
     "rollNo": "24951A0430",
     "name": "KOLLI DIVYA SRI",
@@ -4959,7 +4950,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 552,
+    "masterSno": 551,
     "batchSno": 122,
     "rollNo": "25955A0409",
     "name": "THOKALA SHRAVANKUMAR",
@@ -4968,7 +4959,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 553,
+    "masterSno": 552,
     "batchSno": 123,
     "rollNo": "24951A1203",
     "name": "NAYINI ABHIGNA REDDY",
@@ -4977,7 +4968,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 554,
+    "masterSno": 553,
     "batchSno": 124,
     "rollNo": "24951A1205",
     "name": "RAMAVATH AJAY PRAKASH",
@@ -4986,7 +4977,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 555,
+    "masterSno": 554,
     "batchSno": 125,
     "rollNo": "24951A1207",
     "name": "SATTOOR AMARNATH GOUD",
@@ -4995,7 +4986,7 @@
     "batch": "B1"
   },
   {
-    "masterSno": 556,
+    "masterSno": 555,
     "batchSno": 1,
     "rollNo": "24951A0503",
     "name": "ANANTHULA ABHIGNA",
@@ -5004,7 +4995,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 557,
+    "masterSno": 556,
     "batchSno": 2,
     "rollNo": "24951A0533",
     "name": "SIRIPURAM AMAR SAI",
@@ -5013,7 +5004,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 558,
+    "masterSno": 557,
     "batchSno": 3,
     "rollNo": "24951A05AE",
     "name": "SHAIK BABA VALI",
@@ -5022,7 +5013,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 559,
+    "masterSno": 558,
     "batchSno": 4,
     "rollNo": "24951A05AJ",
     "name": "SHAIK VAZEER AHMED",
@@ -5031,7 +5022,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 560,
+    "masterSno": 559,
     "batchSno": 5,
     "rollNo": "24951A05AU",
     "name": "BURKI SHASHITHA",
@@ -5040,7 +5031,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 561,
+    "masterSno": 560,
     "batchSno": 6,
     "rollNo": "24951A05EF",
     "name": "DUBBAKA VENKATESH",
@@ -5049,7 +5040,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 562,
+    "masterSno": 561,
     "batchSno": 7,
     "rollNo": "24951A05EG",
     "name": "P VENKATESHWAR REDDY",
@@ -5058,7 +5049,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 563,
+    "masterSno": 562,
     "batchSno": 8,
     "rollNo": "24951A05EL",
     "name": "MERGU VISHAL",
@@ -5067,7 +5058,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 564,
+    "masterSno": 563,
     "batchSno": 9,
     "rollNo": "24951A05EN",
     "name": "VADLA VISHAL",
@@ -5076,7 +5067,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 565,
+    "masterSno": 564,
     "batchSno": 10,
     "rollNo": "24951A05EP",
     "name": "AMMANNAGARI VISHNU SAI",
@@ -5085,7 +5076,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 566,
+    "masterSno": 565,
     "batchSno": 11,
     "rollNo": "24951A05EQ",
     "name": "MUDDASANI VISHNU VARDHAN",
@@ -5094,7 +5085,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 567,
+    "masterSno": 566,
     "batchSno": 12,
     "rollNo": "24951A05EX",
     "name": "NALLA YASHWAN",
@@ -5103,7 +5094,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 568,
+    "masterSno": 567,
     "batchSno": 13,
     "rollNo": "24951A05EY",
     "name": "ORUGANTI YASHWANTH REDDY",
@@ -5112,7 +5103,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 569,
+    "masterSno": 568,
     "batchSno": 14,
     "rollNo": "24951A05EZ",
     "name": "BASA YASHWANTH KUMAR",
@@ -5121,7 +5112,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 570,
+    "masterSno": 569,
     "batchSno": 15,
     "rollNo": "24951A05F7",
     "name": "CHINTALACHERUVU LASYA",
@@ -5130,7 +5121,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 571,
+    "masterSno": 570,
     "batchSno": 16,
     "rollNo": "24951A05F8",
     "name": "BANDARI LATHIKA",
@@ -5139,7 +5130,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 572,
+    "masterSno": 571,
     "batchSno": 17,
     "rollNo": "24951A05FA",
     "name": "BOBBALA YASHWITH REDDY",
@@ -5148,7 +5139,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 573,
+    "masterSno": 572,
     "batchSno": 18,
     "rollNo": "24951A05FD",
     "name": "SUDDULA ADITYA",
@@ -5157,7 +5148,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 574,
+    "masterSno": 573,
     "batchSno": 19,
     "rollNo": "24951A05FU",
     "name": "THOTA HANSIKA",
@@ -5166,7 +5157,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 575,
+    "masterSno": 574,
     "batchSno": 20,
     "rollNo": "24951A05FV",
     "name": "LAKKAM HARSHAVARDHAN",
@@ -5175,7 +5166,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 576,
+    "masterSno": 575,
     "batchSno": 21,
     "rollNo": "24951A05FZ",
     "name": "KOMMULA JAGADEESH",
@@ -5184,7 +5175,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 577,
+    "masterSno": 576,
     "batchSno": 22,
     "rollNo": "24951A05G5",
     "name": "CHINTHAKINDI MAANAS",
@@ -5193,7 +5184,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 578,
+    "masterSno": 577,
     "batchSno": 23,
     "rollNo": "24951A05G6",
     "name": "DASARI MADHAVARAO",
@@ -5202,7 +5193,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 579,
+    "masterSno": 578,
     "batchSno": 24,
     "rollNo": "24951A05GK",
     "name": "AEROLLA PRANAY KUMAR",
@@ -5211,7 +5202,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 580,
+    "masterSno": 579,
     "batchSno": 25,
     "rollNo": "24951A05GP",
     "name": "GUNDU RISHENDRA SHIVA",
@@ -5220,7 +5211,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 581,
+    "masterSno": 580,
     "batchSno": 26,
     "rollNo": "24951A05H3",
     "name": "MULINTI MALLIKHARJUN",
@@ -5229,7 +5220,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 582,
+    "masterSno": 581,
     "batchSno": 27,
     "rollNo": "24951A05H4",
     "name": "MASKUR MANASA",
@@ -5238,7 +5229,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 583,
+    "masterSno": 582,
     "batchSno": 28,
     "rollNo": "24951A05H5",
     "name": "BANALA MANAS ABHIRAM",
@@ -5247,7 +5238,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 584,
+    "masterSno": 583,
     "batchSno": 29,
     "rollNo": "24951A05HA",
     "name": "GUNJI SRIDEVI",
@@ -5256,7 +5247,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 585,
+    "masterSno": 584,
     "batchSno": 30,
     "rollNo": "24951A05HB",
     "name": "BEGAMPETA SRINITHA",
@@ -5265,7 +5256,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 586,
+    "masterSno": 585,
     "batchSno": 31,
     "rollNo": "24951A05HD",
     "name": "SARALA VEERESH",
@@ -5274,7 +5265,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 587,
+    "masterSno": 586,
     "batchSno": 32,
     "rollNo": "24951A05HG",
     "name": "PACHIPALA VYSHNAVI",
@@ -5283,7 +5274,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 588,
+    "masterSno": 587,
     "batchSno": 33,
     "rollNo": "24951A05J3",
     "name": "ETLAPURAM MANISH REDDY",
@@ -5292,7 +5283,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 589,
+    "masterSno": 588,
     "batchSno": 34,
     "rollNo": "24951A05J6",
     "name": "ANUMULA MANOJ",
@@ -5301,7 +5292,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 590,
+    "masterSno": 589,
     "batchSno": 35,
     "rollNo": "24951A05J7",
     "name": "RAGAM MANOJ",
@@ -5310,7 +5301,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 591,
+    "masterSno": 590,
     "batchSno": 36,
     "rollNo": "24951A05J9",
     "name": "MD TAKI IMAM",
@@ -5319,7 +5310,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 592,
+    "masterSno": 591,
     "batchSno": 37,
     "rollNo": "24951A05K1",
     "name": "KADIVETI MITHUN",
@@ -5328,7 +5319,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 593,
+    "masterSno": 592,
     "batchSno": 38,
     "rollNo": "24951A05K8",
     "name": "MOHAMMED SOHAIL",
@@ -5337,7 +5328,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 594,
+    "masterSno": 593,
     "batchSno": 39,
     "rollNo": "24951A05K9",
     "name": "PANDLA MOHANA ROOPA",
@@ -5346,7 +5337,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 595,
+    "masterSno": 594,
     "batchSno": 40,
     "rollNo": "24951A05L0",
     "name": "PEREPI MOHIT",
@@ -5355,7 +5346,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 596,
+    "masterSno": 595,
     "batchSno": 41,
     "rollNo": "24951A05L1",
     "name": "POKALA MOKSHITH",
@@ -5364,7 +5355,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 597,
+    "masterSno": 596,
     "batchSno": 42,
     "rollNo": "24951A05L4",
     "name": "ENAGANDULA MUKTHESHWAR",
@@ -5373,7 +5364,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 598,
+    "masterSno": 597,
     "batchSno": 43,
     "rollNo": "24951A05L5",
     "name": "SINGAREDDY NAGA KARTHIK REDDY",
@@ -5382,7 +5373,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 599,
+    "masterSno": 598,
     "batchSno": 44,
     "rollNo": "24951A05L6",
     "name": "JAGGA NAGA MANOGNA SAI",
@@ -5391,7 +5382,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 600,
+    "masterSno": 599,
     "batchSno": 45,
     "rollNo": "24951A05M6",
     "name": "PULLEPU NAVYA DURGA",
@@ -5400,7 +5391,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 601,
+    "masterSno": 600,
     "batchSno": 46,
     "rollNo": "24951A05N1",
     "name": "BANOTHU NIKHIL NAIK",
@@ -5409,7 +5400,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 602,
+    "masterSno": 601,
     "batchSno": 47,
     "rollNo": "24951A05N5",
     "name": "BIRADAR NITHISH",
@@ -5418,7 +5409,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 603,
+    "masterSno": 602,
     "batchSno": 48,
     "rollNo": "24951A05N7",
     "name": "P OM SAI TEJA REDDY",
@@ -5427,7 +5418,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 604,
+    "masterSno": 603,
     "batchSno": 49,
     "rollNo": "24951A05N8",
     "name": "OMKAR YOGESH GODGE",
@@ -5436,7 +5427,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 605,
+    "masterSno": 604,
     "batchSno": 50,
     "rollNo": "24951A05P7",
     "name": "PATHLAVATH PRABHAS NAIK",
@@ -5445,7 +5436,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 606,
+    "masterSno": 605,
     "batchSno": 51,
     "rollNo": "24951A05Q3",
     "name": "PRANIT KAMAL KANDULA",
@@ -5454,7 +5445,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 607,
+    "masterSno": 606,
     "batchSno": 52,
     "rollNo": "24951A05R0",
     "name": "KUDIKILLA PREETHI",
@@ -5463,7 +5454,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 608,
+    "masterSno": 607,
     "batchSno": 53,
     "rollNo": "24951A05R3",
     "name": "MADAVI PRUTHVI RAJ",
@@ -5472,7 +5463,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 609,
+    "masterSno": 608,
     "batchSno": 54,
     "rollNo": "24951A05R4",
     "name": "RAGIMAN RACHEL THANIA",
@@ -5481,7 +5472,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 610,
+    "masterSno": 609,
     "batchSno": 55,
     "rollNo": "24951A05R6",
     "name": "RAMAVATH RAHUL",
@@ -5490,7 +5481,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 611,
+    "masterSno": 610,
     "batchSno": 56,
     "rollNo": "24951A05R9",
     "name": "KORRA RAJESH KUMAR",
@@ -5499,7 +5490,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 612,
+    "masterSno": 611,
     "batchSno": 57,
     "rollNo": "24951A05T5",
     "name": "RATHOD RAHUL",
@@ -5508,7 +5499,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 613,
+    "masterSno": 612,
     "batchSno": 58,
     "rollNo": "24951A05U5",
     "name": "RITHIN KAMALA RAGHU",
@@ -5517,7 +5508,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 614,
+    "masterSno": 613,
     "batchSno": 59,
     "rollNo": "24951A05U6",
     "name": "RAVOORI RITHIN",
@@ -5526,7 +5517,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 615,
+    "masterSno": 614,
     "batchSno": 60,
     "rollNo": "24951A05V0",
     "name": "GUGULOTHU ROSHAN",
@@ -5535,7 +5526,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 616,
+    "masterSno": 615,
     "batchSno": 61,
     "rollNo": "24951A05Y5",
     "name": "RACHAKATLA SAI VEEKSHITH",
@@ -5544,7 +5535,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 617,
+    "masterSno": 616,
     "batchSno": 62,
     "rollNo": "24951A05Y9",
     "name": "GUNTUKU SAMPATH KUMAR",
@@ -5553,7 +5544,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 618,
+    "masterSno": 617,
     "batchSno": 63,
     "rollNo": "24951A05Z2",
     "name": "KANKIPATI SANDEEP",
@@ -5562,7 +5553,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 619,
+    "masterSno": 618,
     "batchSno": 64,
     "rollNo": "24951A05Z6",
     "name": "MARATI SANNY",
@@ -5571,7 +5562,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 620,
+    "masterSno": 619,
     "batchSno": 65,
     "rollNo": "25955A0503",
     "name": "VAIRAGYA AMULYA",
@@ -5580,7 +5571,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 621,
+    "masterSno": 620,
     "batchSno": 66,
     "rollNo": "25955A0504",
     "name": "TEGAMPURE ANKITHA REDDY",
@@ -5589,7 +5580,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 622,
+    "masterSno": 621,
     "batchSno": 67,
     "rollNo": "25955A0505",
     "name": "CHAND BI BEGUM",
@@ -5598,7 +5589,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 623,
+    "masterSno": 622,
     "batchSno": 68,
     "rollNo": "25955A0506",
     "name": "G CHARAN TEJ",
@@ -5607,7 +5598,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 624,
+    "masterSno": 623,
     "batchSno": 69,
     "rollNo": "25955A0507",
     "name": "DODDIKAR GOUTHAM",
@@ -5616,7 +5607,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 625,
+    "masterSno": 624,
     "batchSno": 70,
     "rollNo": "25955A0509",
     "name": "AKULA HARSHITH KUMAR",
@@ -5625,7 +5616,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 626,
+    "masterSno": 625,
     "batchSno": 71,
     "rollNo": "25955A0511",
     "name": "MANCHARLA KARTHIK",
@@ -5634,7 +5625,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 627,
+    "masterSno": 626,
     "batchSno": 72,
     "rollNo": "25955A0514",
     "name": "AMGOUTH LOKESH NAYAK",
@@ -5643,7 +5634,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 628,
+    "masterSno": 627,
     "batchSno": 73,
     "rollNo": "25955A0516",
     "name": "JALADI NAGA HARSHITH",
@@ -5652,7 +5643,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 629,
+    "masterSno": 628,
     "batchSno": 74,
     "rollNo": "25955A0518",
     "name": "BONTHURI NAVYA NANDANA",
@@ -5661,7 +5652,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 630,
+    "masterSno": 629,
     "batchSno": 75,
     "rollNo": "25955A0523",
     "name": "MEENUGA POOJITHA",
@@ -5670,7 +5661,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 631,
+    "masterSno": 630,
     "batchSno": 76,
     "rollNo": "25955A0526",
     "name": "KANCHU RAMCHARAN",
@@ -5679,7 +5670,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 632,
+    "masterSno": 631,
     "batchSno": 77,
     "rollNo": "25955A0527",
     "name": "MOYYADI REVANTH KUMAR",
@@ -5688,7 +5679,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 633,
+    "masterSno": 632,
     "batchSno": 78,
     "rollNo": "25955A0528",
     "name": "VADNALA ROHITH",
@@ -5697,7 +5688,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 634,
+    "masterSno": 633,
     "batchSno": 79,
     "rollNo": "25955A0529",
     "name": "POTRU RUSHITHA",
@@ -5706,7 +5697,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 635,
+    "masterSno": 634,
     "batchSno": 80,
     "rollNo": "25955A0535",
     "name": "NADIKUDI SHIVA PRADEEP",
@@ -5715,7 +5706,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 636,
+    "masterSno": 635,
     "batchSno": 81,
     "rollNo": "25955A0536",
     "name": "EJJAGIRI SHIVASAI",
@@ -5724,7 +5715,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 637,
+    "masterSno": 636,
     "batchSno": 82,
     "rollNo": "25955A0537",
     "name": "TANGALLAPALLY SHREYASREE",
@@ -5733,7 +5724,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 638,
+    "masterSno": 637,
     "batchSno": 83,
     "rollNo": "25955A0538",
     "name": "P SIDDARTHA",
@@ -5742,7 +5733,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 639,
+    "masterSno": 638,
     "batchSno": 84,
     "rollNo": "25955A0539",
     "name": "NADDI SRAVANTHI",
@@ -5751,7 +5742,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 640,
+    "masterSno": 639,
     "batchSno": 85,
     "rollNo": "25955A0541",
     "name": "RACHA SRINIDHI",
@@ -5760,7 +5751,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 641,
+    "masterSno": 640,
     "batchSno": 86,
     "rollNo": "25955A0543",
     "name": "ENJAMURI SURYA KIRAN",
@@ -5769,7 +5760,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 642,
+    "masterSno": 641,
     "batchSno": 87,
     "rollNo": "25955A0547",
     "name": "DAMERA VARSHINI",
@@ -5778,7 +5769,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 643,
+    "masterSno": 642,
     "batchSno": 88,
     "rollNo": "25955A0549",
     "name": "V VYSHNAVI",
@@ -5787,7 +5778,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 644,
+    "masterSno": 643,
     "batchSno": 89,
     "rollNo": "24951A05HE",
     "name": "KONKALA VIGNESH NAIDU",
@@ -5796,7 +5787,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 645,
+    "masterSno": 644,
     "batchSno": 90,
     "rollNo": "24951A0517",
     "name": "KUTHADI AKANKSHA",
@@ -5805,7 +5796,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 646,
+    "masterSno": 645,
     "batchSno": 91,
     "rollNo": "24951A05Z5",
     "name": "KOLLI SANKEERHANA",
@@ -5814,7 +5805,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 647,
+    "masterSno": 646,
     "batchSno": 92,
     "rollNo": "25955A0550",
     "name": "SURUBULLA YASHWANTH",
@@ -5823,7 +5814,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 648,
+    "masterSno": 647,
     "batchSno": 93,
     "rollNo": "25955A0525",
     "name": "MUTHYAM RAMADEVI",
@@ -5832,7 +5823,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 649,
+    "masterSno": 648,
     "batchSno": 94,
     "rollNo": "25955A0532",
     "name": "PERUMULA SHARANYA",
@@ -5841,7 +5832,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 650,
+    "masterSno": 649,
     "batchSno": 95,
     "rollNo": "25955A0533",
     "name": "SADIYA SHAZEEN",
@@ -5850,7 +5841,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 651,
+    "masterSno": 650,
     "batchSno": 96,
     "rollNo": "24951A0599",
     "name": "MALA GOWTHAMI SUSEELA",
@@ -5859,7 +5850,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 652,
+    "masterSno": 651,
     "batchSno": 97,
     "rollNo": "24951A05B9",
     "name": "KATURI HIMAJA",
@@ -5868,7 +5859,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 653,
+    "masterSno": 652,
     "batchSno": 98,
     "rollNo": "24951A0201",
     "name": "ABHIRAM CHINDAM",
@@ -5877,7 +5868,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 654,
+    "masterSno": 653,
     "batchSno": 99,
     "rollNo": "24951A0209",
     "name": "NAYINI MOUVYA",
@@ -5886,7 +5877,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 655,
+    "masterSno": 654,
     "batchSno": 100,
     "rollNo": "24951A0210",
     "name": "G NIKESH",
@@ -5895,7 +5886,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 656,
+    "masterSno": 655,
     "batchSno": 101,
     "rollNo": "24951A0214",
     "name": "KUNCHALA PRANAYA SREE",
@@ -5904,7 +5895,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 657,
+    "masterSno": 656,
     "batchSno": 102,
     "rollNo": "24951A0215",
     "name": "BASABOINA PRANEETH KUMAR",
@@ -5913,7 +5904,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 658,
+    "masterSno": 657,
     "batchSno": 103,
     "rollNo": "24951A0216",
     "name": "BATHINI PRATHIK",
@@ -5922,7 +5913,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 659,
+    "masterSno": 658,
     "batchSno": 104,
     "rollNo": "24951A0218",
     "name": "GOKARI SAMYUKTHA",
@@ -5931,7 +5922,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 660,
+    "masterSno": 659,
     "batchSno": 105,
     "rollNo": "24951A0220",
     "name": "DABBEDA SHARANYA",
@@ -5940,7 +5931,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 661,
+    "masterSno": 660,
     "batchSno": 106,
     "rollNo": "24951A0221",
     "name": "GUMMALLA SHIVANI",
@@ -5949,7 +5940,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 662,
+    "masterSno": 661,
     "batchSno": 107,
     "rollNo": "24951A0223",
     "name": "THUMMA SUSHANTH",
@@ -5958,7 +5949,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 663,
+    "masterSno": 662,
     "batchSno": 108,
     "rollNo": "24951A0227",
     "name": "REVILLA VENKATA MANIDEEP",
@@ -5967,7 +5958,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 664,
+    "masterSno": 663,
     "batchSno": 109,
     "rollNo": "24951A0228",
     "name": "DILLI VINEETH KUMAR",
@@ -5976,7 +5967,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 665,
+    "masterSno": 664,
     "batchSno": 110,
     "rollNo": "24951A0229",
     "name": "MALUKULA VISHNUVARDHAN",
@@ -5985,7 +5976,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 666,
+    "masterSno": 665,
     "batchSno": 111,
     "rollNo": "24951A0230",
     "name": "BANDI YASHWANTH",
@@ -5994,7 +5985,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 667,
+    "masterSno": 666,
     "batchSno": 112,
     "rollNo": "25955A0203",
     "name": "BOINAPALLI NANDINI",
@@ -6003,7 +5994,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 668,
+    "masterSno": 667,
     "batchSno": 113,
     "rollNo": "24951A1209",
     "name": "THALUGULA ANIL KUMAR",
@@ -6012,7 +6003,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 669,
+    "masterSno": 668,
     "batchSno": 114,
     "rollNo": "24951A1210",
     "name": "MEGHAVATH ANITHA",
@@ -6021,7 +6012,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 670,
+    "masterSno": 669,
     "batchSno": 115,
     "rollNo": "24951A1213",
     "name": "AINAPUR ANUSH",
@@ -6030,7 +6021,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 671,
+    "masterSno": 670,
     "batchSno": 116,
     "rollNo": "24951A1215",
     "name": "MERUGU ARUN TEJA",
@@ -6039,7 +6030,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 672,
+    "masterSno": 671,
     "batchSno": 117,
     "rollNo": "24951A1216",
     "name": "NAGUR ASHREEN",
@@ -6048,7 +6039,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 673,
+    "masterSno": 672,
     "batchSno": 118,
     "rollNo": "24951A1217",
     "name": "LAKAMSANI BALA AISHWARYA",
@@ -6057,7 +6048,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 674,
+    "masterSno": 673,
     "batchSno": 119,
     "rollNo": "24951A1218",
     "name": "KUNCHAPU BALRAJ",
@@ -6066,7 +6057,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 675,
+    "masterSno": 674,
     "batchSno": 120,
     "rollNo": "24951A1219",
     "name": "PUPPALA CHARAN",
@@ -6075,7 +6066,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 676,
+    "masterSno": 675,
     "batchSno": 121,
     "rollNo": "24951A1221",
     "name": "JULURI DATTAKUMAR",
@@ -6084,7 +6075,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 677,
+    "masterSno": 676,
     "batchSno": 122,
     "rollNo": "24951A1222",
     "name": "DEBASMITA SAHOO",
@@ -6093,7 +6084,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 678,
+    "masterSno": 677,
     "batchSno": 123,
     "rollNo": "24951A1225",
     "name": "DEVASATH GOVIND NAIK",
@@ -6102,7 +6093,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 679,
+    "masterSno": 678,
     "batchSno": 124,
     "rollNo": "24951A1226",
     "name": "TEJAVATH GOWTHAM",
@@ -6111,7 +6102,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 680,
+    "masterSno": 679,
     "batchSno": 125,
     "rollNo": "24951A1228",
     "name": "GADDAM HAASINI",
@@ -6120,7 +6111,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 681,
+    "masterSno": 680,
     "batchSno": 126,
     "rollNo": "24951A1229",
     "name": "KASANAGOTTU HARINI",
@@ -6129,7 +6120,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 682,
+    "masterSno": 681,
     "batchSno": 127,
     "rollNo": "24951A1231",
     "name": "NARAVENI HARSHA SAGAR",
@@ -6138,7 +6129,7 @@
     "batch": "B2"
   },
   {
-    "masterSno": 683,
+    "masterSno": 682,
     "batchSno": 1,
     "rollNo": "24951A6602",
     "name": "VANGALA ABHIJIT KUMAR",
@@ -6147,7 +6138,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 684,
+    "masterSno": 683,
     "batchSno": 2,
     "rollNo": "24951A6606",
     "name": "PANCHULA ABHINAYA",
@@ -6156,7 +6147,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 685,
+    "masterSno": 684,
     "batchSno": 3,
     "rollNo": "24951A6607",
     "name": "CHALLAWAR ABHISHEK",
@@ -6165,7 +6156,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 686,
+    "masterSno": 685,
     "batchSno": 4,
     "rollNo": "24951A6613",
     "name": "NELLI AKSHARA",
@@ -6174,7 +6165,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 687,
+    "masterSno": 686,
     "batchSno": 5,
     "rollNo": "24951A6619",
     "name": "CHIDEM ASHA KIRANMAI",
@@ -6183,7 +6174,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 688,
+    "masterSno": 687,
     "batchSno": 6,
     "rollNo": "24951A6620",
     "name": "PEECHARA ASHRITH RAO",
@@ -6192,7 +6183,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 689,
+    "masterSno": 688,
     "batchSno": 7,
     "rollNo": "24951A6623",
     "name": "NAVVOTHU BALAJI",
@@ -6201,7 +6192,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 690,
+    "masterSno": 689,
     "batchSno": 8,
     "rollNo": "24951A6624",
     "name": "AINABOINA BHANDHAVI",
@@ -6210,7 +6201,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 691,
+    "masterSno": 690,
     "batchSno": 9,
     "rollNo": "24951A6625",
     "name": "MALLIKANTI BHANU SRI",
@@ -6219,7 +6210,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 692,
+    "masterSno": 691,
     "batchSno": 10,
     "rollNo": "24951A6627",
     "name": "AKARAPU BHAVESH",
@@ -6228,7 +6219,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 693,
+    "masterSno": 692,
     "batchSno": 11,
     "rollNo": "24951A6630",
     "name": "GANDRATHI CHANDAR",
@@ -6237,7 +6228,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 694,
+    "masterSno": 693,
     "batchSno": 12,
     "rollNo": "24951A6635",
     "name": "PARIKIRALA DEDIPYA",
@@ -6246,7 +6237,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 695,
+    "masterSno": 694,
     "batchSno": 13,
     "rollNo": "24951A6636",
     "name": "BHYRE DEEKSHITA SREE",
@@ -6255,7 +6246,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 696,
+    "masterSno": 695,
     "batchSno": 14,
     "rollNo": "24951A6637",
     "name": "PAILLA DEEKSHITHA",
@@ -6264,7 +6255,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 697,
+    "masterSno": 696,
     "batchSno": 15,
     "rollNo": "24951A6638",
     "name": "ADUSUMALLI DHANA LAKSHMI SIRI",
@@ -6273,7 +6264,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 698,
+    "masterSno": 697,
     "batchSno": 16,
     "rollNo": "24951A6639",
     "name": "DAKAMARI DHARANI",
@@ -6282,7 +6273,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 699,
+    "masterSno": 698,
     "batchSno": 17,
     "rollNo": "24951A6640",
     "name": "DIKSHIT KUMAR JALUI",
@@ -6291,7 +6282,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 700,
+    "masterSno": 699,
     "batchSno": 18,
     "rollNo": "24951A6641",
     "name": "K GEETHIKA",
@@ -6300,7 +6291,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 701,
+    "masterSno": 700,
     "batchSno": 19,
     "rollNo": "24951A6642",
     "name": "ATLA GEETHIKA VARMA",
@@ -6309,7 +6300,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 702,
+    "masterSno": 701,
     "batchSno": 20,
     "rollNo": "24951A6643",
     "name": "GHOUSIYA BEGUM",
@@ -6318,7 +6309,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 703,
+    "masterSno": 702,
     "batchSno": 21,
     "rollNo": "24951A6649",
     "name": "SHANABOINA HARSHITH",
@@ -6327,7 +6318,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 704,
+    "masterSno": 703,
     "batchSno": 22,
     "rollNo": "24951A6650",
     "name": "Avadutha Harshitha",
@@ -6336,7 +6327,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 705,
+    "masterSno": 704,
     "batchSno": 23,
     "rollNo": "24951A6651",
     "name": "Nalusani Harshith Reddy",
@@ -6345,7 +6336,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 706,
+    "masterSno": 705,
     "batchSno": 24,
     "rollNo": "24951A6653",
     "name": "BATTINI HASINI",
@@ -6354,7 +6345,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 707,
+    "masterSno": 706,
     "batchSno": 25,
     "rollNo": "24951A6658",
     "name": "Ammineni Jahnavi",
@@ -6363,7 +6354,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 708,
+    "masterSno": 707,
     "batchSno": 26,
     "rollNo": "24951A6659",
     "name": "BURUGU JAHNAVI",
@@ -6372,7 +6363,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 709,
+    "masterSno": 708,
     "batchSno": 27,
     "rollNo": "24951A6662",
     "name": "KUMMARI JASHWANTH",
@@ -6381,7 +6372,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 710,
+    "masterSno": 709,
     "batchSno": 28,
     "rollNo": "24951A6664",
     "name": "Jayadithya Shravage",
@@ -6390,7 +6381,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 711,
+    "masterSno": 710,
     "batchSno": 29,
     "rollNo": "24951A6666",
     "name": "KATTA JAYA SAATVIK RAHUL",
@@ -6399,7 +6390,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 712,
+    "masterSno": 711,
     "batchSno": 30,
     "rollNo": "24951A6668",
     "name": "PANGA JUSTINSON",
@@ -6408,7 +6399,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 713,
+    "masterSno": 712,
     "batchSno": 31,
     "rollNo": "24951A6670",
     "name": "BODDUPALLI KALPANA",
@@ -6417,7 +6408,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 714,
+    "masterSno": 713,
     "batchSno": 32,
     "rollNo": "24951A6671",
     "name": "JADI KAMAL KARTHIK",
@@ -6426,7 +6417,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 715,
+    "masterSno": 714,
     "batchSno": 33,
     "rollNo": "24951A6673",
     "name": "KODURI KARTHIKEYA",
@@ -6435,7 +6426,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 716,
+    "masterSno": 715,
     "batchSno": 34,
     "rollNo": "24951A6675",
     "name": "METLA KHYATHI",
@@ -6444,7 +6435,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 717,
+    "masterSno": 716,
     "batchSno": 35,
     "rollNo": "24951A6678",
     "name": "CHALLAPALLI KOUSHIK",
@@ -6453,7 +6444,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 718,
+    "masterSno": 717,
     "batchSno": 36,
     "rollNo": "24951A6681",
     "name": "GORANTLA LAASYA",
@@ -6462,7 +6453,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 719,
+    "masterSno": 718,
     "batchSno": 37,
     "rollNo": "24951A6682",
     "name": "RUDRAKSHULA LAKSHMI SURYA MALLESWARI",
@@ -6471,7 +6462,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 720,
+    "masterSno": 719,
     "batchSno": 38,
     "rollNo": "24951A6689",
     "name": "CHANDIREDDY LIKHITHA REDDY",
@@ -6480,7 +6471,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 721,
+    "masterSno": 720,
     "batchSno": 39,
     "rollNo": "24951A6693",
     "name": "GAJULA MANASA",
@@ -6489,7 +6480,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 722,
+    "masterSno": 721,
     "batchSno": 40,
     "rollNo": "24951A6695",
     "name": "MALLARAM MANIDEEP",
@@ -6498,7 +6489,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 723,
+    "masterSno": 722,
     "batchSno": 41,
     "rollNo": "24951A66A2",
     "name": "BEVARA MEGHANA",
@@ -6507,7 +6498,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 724,
+    "masterSno": 723,
     "batchSno": 42,
     "rollNo": "24951A66A6",
     "name": "MOHAMMED RAHMAN ALI",
@@ -6516,7 +6507,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 725,
+    "masterSno": 724,
     "batchSno": 43,
     "rollNo": "24951A66A7",
     "name": "MOHAMMED ZAMEER HUSSAIN",
@@ -6525,7 +6516,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 726,
+    "masterSno": 725,
     "batchSno": 44,
     "rollNo": "24951A66B2",
     "name": "GUNDU NANDINI",
@@ -6534,7 +6525,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 727,
+    "masterSno": 726,
     "batchSno": 45,
     "rollNo": "24951A66C0",
     "name": "MUSTHADHAR NIDHI SINGH",
@@ -6543,7 +6534,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 728,
+    "masterSno": 727,
     "batchSno": 46,
     "rollNo": "24951A66C6",
     "name": "PULLANNAGARI NISHITHA REDDY",
@@ -6552,7 +6543,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 729,
+    "masterSno": 728,
     "batchSno": 47,
     "rollNo": "24951A66C8",
     "name": "K NITHYA SREE",
@@ -6561,7 +6552,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 730,
+    "masterSno": 729,
     "batchSno": 48,
     "rollNo": "24951A66C9",
     "name": "YERUVA L NIVAS REDDY",
@@ -6570,7 +6561,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 731,
+    "masterSno": 730,
     "batchSno": 49,
     "rollNo": "24951A66D1",
     "name": "VUDUMUDI PAVAN SAI",
@@ -6579,7 +6570,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 732,
+    "masterSno": 731,
     "batchSno": 50,
     "rollNo": "24951A66D3",
     "name": "Nuthi Pooja Sree",
@@ -6588,7 +6579,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 733,
+    "masterSno": 732,
     "batchSno": 51,
     "rollNo": "24951A66D6",
     "name": "RASALA PRANEETH",
@@ -6597,7 +6588,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 734,
+    "masterSno": 733,
     "batchSno": 52,
     "rollNo": "24951A66E3",
     "name": "Kota Radha Krishna Reddy",
@@ -6606,7 +6597,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 735,
+    "masterSno": 734,
     "batchSno": 53,
     "rollNo": "24951A66E4",
     "name": "KARLA RAGHAVENDRA SAI",
@@ -6615,7 +6606,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 736,
+    "masterSno": 735,
     "batchSno": 54,
     "rollNo": "24951A66E6",
     "name": "KANSOTH RAKESH",
@@ -6624,7 +6615,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 737,
+    "masterSno": 736,
     "batchSno": 55,
     "rollNo": "24951A66E8",
     "name": "KESHABOINA RAMCHARAN",
@@ -6633,7 +6624,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 738,
+    "masterSno": 737,
     "batchSno": 56,
     "rollNo": "24951A66F2",
     "name": "M RAVI KUMAR",
@@ -6642,7 +6633,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 739,
+    "masterSno": 738,
     "batchSno": 57,
     "rollNo": "24951A66F6",
     "name": "KARIVEDA RISHITH REDDY",
@@ -6651,7 +6642,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 740,
+    "masterSno": 739,
     "batchSno": 58,
     "rollNo": "24951A66F9",
     "name": "VANGA RUDIVEEK",
@@ -6660,7 +6651,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 741,
+    "masterSno": 740,
     "batchSno": 59,
     "rollNo": "24951A66G3",
     "name": "SAAKET BALDAWA",
@@ -6669,7 +6660,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 742,
+    "masterSno": 741,
     "batchSno": 60,
     "rollNo": "24951A66H5",
     "name": "DOMA SAI MAHITH GUPTA",
@@ -6678,7 +6669,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 743,
+    "masterSno": 742,
     "batchSno": 61,
     "rollNo": "24951A66H8",
     "name": "PATLOLLA SAI SUSHANTH REDDY",
@@ -6687,7 +6678,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 744,
+    "masterSno": 743,
     "batchSno": 62,
     "rollNo": "24951A66J3",
     "name": "SURANENI SANNIK",
@@ -6696,7 +6687,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 745,
+    "masterSno": 744,
     "batchSno": 63,
     "rollNo": "24951A66J4",
     "name": "GORRE SANTHOSH KUMAR",
@@ -6705,7 +6696,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 746,
+    "masterSno": 745,
     "batchSno": 64,
     "rollNo": "24951A66J5",
     "name": "SANTOSH MADGI",
@@ -6714,7 +6705,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 747,
+    "masterSno": 746,
     "batchSno": 65,
     "rollNo": "24951A66J7",
     "name": "VARIGANJI SARAH SATYA PRAKASHNI",
@@ -6723,7 +6714,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 748,
+    "masterSno": 747,
     "batchSno": 66,
     "rollNo": "24951A66J9",
     "name": "VELADHI SATHVIK",
@@ -6732,7 +6723,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 749,
+    "masterSno": 748,
     "batchSno": 67,
     "rollNo": "24951A66K4",
     "name": "SHAIK TAHURA TARANUM",
@@ -6741,7 +6732,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 750,
+    "masterSno": 749,
     "batchSno": 68,
     "rollNo": "24951A66L0",
     "name": "SABHAVATH SHASHI",
@@ -6750,7 +6741,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 751,
+    "masterSno": 750,
     "batchSno": 69,
     "rollNo": "24951A66L1",
     "name": "AZMEERA SHIRISHA",
@@ -6759,7 +6750,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 752,
+    "masterSno": 751,
     "batchSno": 70,
     "rollNo": "24951A66L3",
     "name": "GAJJI SHIVA KUMAR",
@@ -6768,7 +6759,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 753,
+    "masterSno": 752,
     "batchSno": 71,
     "rollNo": "24951A66L4",
     "name": "SHIVANI BUDDE",
@@ -6777,7 +6768,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 754,
+    "masterSno": 753,
     "batchSno": 72,
     "rollNo": "24951A66L5",
     "name": "PODDUTURI SHLOKA REDDY",
@@ -6786,7 +6777,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 755,
+    "masterSno": 754,
     "batchSno": 73,
     "rollNo": "24951A66L9",
     "name": "SHRUSHTHI JOSHI",
@@ -6795,7 +6786,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 756,
+    "masterSno": 755,
     "batchSno": 74,
     "rollNo": "24951A66M0",
     "name": "MULLAPUDI SINDHUJA",
@@ -6804,7 +6795,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 757,
+    "masterSno": 756,
     "batchSno": 75,
     "rollNo": "24951A66M1",
     "name": "SANGANI SINDHUJA",
@@ -6813,7 +6804,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 758,
+    "masterSno": 757,
     "batchSno": 76,
     "rollNo": "24951A66M3",
     "name": "SOLIPURAM SPOORTHI",
@@ -6822,7 +6813,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 759,
+    "masterSno": 758,
     "batchSno": 77,
     "rollNo": "24951A66M4",
     "name": "VADLURI SRAVANI",
@@ -6831,7 +6822,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 760,
+    "masterSno": 759,
     "batchSno": 78,
     "rollNo": "24951A66M5",
     "name": "CHENNAMADHAVUNI SRAVYA",
@@ -6840,7 +6831,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 761,
+    "masterSno": 760,
     "batchSno": 79,
     "rollNo": "24951A66N0",
     "name": "MYARADI SRI HARI",
@@ -6849,7 +6840,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 762,
+    "masterSno": 761,
     "batchSno": 80,
     "rollNo": "24951A66N8",
     "name": "KATIKELA SWETHA",
@@ -6858,7 +6849,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 763,
+    "masterSno": 762,
     "batchSno": 81,
     "rollNo": "24951A66N9",
     "name": "SYED AFRID",
@@ -6867,7 +6858,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 764,
+    "masterSno": 763,
     "batchSno": 82,
     "rollNo": "24951A66P4",
     "name": "BYREDDY UMA VARSHINI",
@@ -6876,7 +6867,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 765,
+    "masterSno": 764,
     "batchSno": 83,
     "rollNo": "24951A66P5",
     "name": "GOUNDLA VAISHNAVI",
@@ -6885,7 +6876,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 766,
+    "masterSno": 765,
     "batchSno": 84,
     "rollNo": "24951A66P6",
     "name": "MEDHARI VAMSHI KRISHNA",
@@ -6894,7 +6885,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 767,
+    "masterSno": 766,
     "batchSno": 85,
     "rollNo": "24951A66Q5",
     "name": "Y VIKRANTH REDDY",
@@ -6903,7 +6894,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 768,
+    "masterSno": 767,
     "batchSno": 86,
     "rollNo": "24951A66R4",
     "name": "VYSHNAVI MAALE",
@@ -6912,7 +6903,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 769,
+    "masterSno": 768,
     "batchSno": 87,
     "rollNo": "24951A66R7",
     "name": "TEJAVATH YOGITHA",
@@ -6921,7 +6912,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 770,
+    "masterSno": 769,
     "batchSno": 88,
     "rollNo": "25955A6604",
     "name": "RATHOD GAYATHRI",
@@ -6930,7 +6921,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 771,
+    "masterSno": 770,
     "batchSno": 89,
     "rollNo": "25955A6605",
     "name": "ETTAVENA JAGADHA SREE",
@@ -6939,7 +6930,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 772,
+    "masterSno": 771,
     "batchSno": 90,
     "rollNo": "25955A6606",
     "name": "PALA KARTHIKESHWAR",
@@ -6948,7 +6939,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 773,
+    "masterSno": 772,
     "batchSno": 91,
     "rollNo": "25955A6607",
     "name": "MADDI KARTHIKEYA",
@@ -6957,7 +6948,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 774,
+    "masterSno": 773,
     "batchSno": 92,
     "rollNo": "25955A6610",
     "name": "B LOKESH",
@@ -6966,7 +6957,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 775,
+    "masterSno": 774,
     "batchSno": 93,
     "rollNo": "25955A6618",
     "name": "MANDAL RAVITEJA",
@@ -6975,7 +6966,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 776,
+    "masterSno": 775,
     "batchSno": 94,
     "rollNo": "25955A6619",
     "name": "DANDI RENUKA DHARMI",
@@ -6984,7 +6975,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 777,
+    "masterSno": 776,
     "batchSno": 95,
     "rollNo": "25955A6620",
     "name": "POTHINA SAI NIRANJAN",
@@ -6993,7 +6984,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 778,
+    "masterSno": 777,
     "batchSno": 96,
     "rollNo": "25955A6622",
     "name": "KURAPATI SAISREE",
@@ -7002,7 +6993,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 779,
+    "masterSno": 778,
     "batchSno": 97,
     "rollNo": "25955A6623",
     "name": "MOTAM SHIVA",
@@ -7011,7 +7002,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 780,
+    "masterSno": 779,
     "batchSno": 98,
     "rollNo": "25955A6624",
     "name": "MULUKUNTLA SRIRAM",
@@ -7020,7 +7011,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 781,
+    "masterSno": 780,
     "batchSno": 99,
     "rollNo": "25955A6625",
     "name": "TELUGU VENKATESH",
@@ -7029,7 +7020,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 782,
+    "masterSno": 781,
     "batchSno": 100,
     "rollNo": "25955A6626",
     "name": "K VENNELA",
@@ -7038,7 +7029,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 783,
+    "masterSno": 782,
     "batchSno": 101,
     "rollNo": "25955A6627",
     "name": "VORAM VENNELA",
@@ -7047,7 +7038,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 784,
+    "masterSno": 783,
     "batchSno": 102,
     "rollNo": "24951A1234",
     "name": "JOGI HEMALATHA",
@@ -7056,7 +7047,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 785,
+    "masterSno": 784,
     "batchSno": 103,
     "rollNo": "24951A1237",
     "name": "VETSA KAMALIKA",
@@ -7065,7 +7056,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 786,
+    "masterSno": 785,
     "batchSno": 104,
     "rollNo": "24951A1240",
     "name": "CHEKURI KEERTHANA",
@@ -7074,7 +7065,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 787,
+    "masterSno": 786,
     "batchSno": 105,
     "rollNo": "24951A1242",
     "name": "THATIKONDA LAKSHMI PURNIMA",
@@ -7083,7 +7074,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 788,
+    "masterSno": 787,
     "batchSno": 106,
     "rollNo": "24951A1244",
     "name": "KOTHAGOLLA LIKHIT YADAV",
@@ -7092,7 +7083,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 789,
+    "masterSno": 788,
     "batchSno": 107,
     "rollNo": "24951A1247",
     "name": "PASIKE LOKESH",
@@ -7101,7 +7092,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 790,
+    "masterSno": 789,
     "batchSno": 108,
     "rollNo": "24951A1251",
     "name": "MOHAMMED ABDUL RAHEEM",
@@ -7110,7 +7101,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 791,
+    "masterSno": 790,
     "batchSno": 109,
     "rollNo": "24951A1258",
     "name": "KAMANDLA NIKHITHA",
@@ -7119,7 +7110,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 792,
+    "masterSno": 791,
     "batchSno": 110,
     "rollNo": "24951A1264",
     "name": "GOMARAM PRATHIMA REDDY",
@@ -7128,7 +7119,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 793,
+    "masterSno": 792,
     "batchSno": 111,
     "rollNo": "24951A1267",
     "name": "SHAKAMURI RAGHA SREE",
@@ -7137,7 +7128,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 794,
+    "masterSno": 793,
     "batchSno": 112,
     "rollNo": "24951A1268",
     "name": "GADCHANDA RAGHUPATHI",
@@ -7146,7 +7137,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 795,
+    "masterSno": 794,
     "batchSno": 113,
     "rollNo": "24951A1270",
     "name": "KASARLA RAMCHANDRA REDDY",
@@ -7155,7 +7146,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 796,
+    "masterSno": 795,
     "batchSno": 114,
     "rollNo": "24951A1271",
     "name": "NINAVATH RAMYA SREE",
@@ -7164,7 +7155,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 797,
+    "masterSno": 796,
     "batchSno": 115,
     "rollNo": "24951A1276",
     "name": "ALETI ROHAN REDDY",
@@ -7173,7 +7164,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 798,
+    "masterSno": 797,
     "batchSno": 116,
     "rollNo": "24951A1278",
     "name": "VEMULA ROSHITH REDDY",
@@ -7182,7 +7173,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 799,
+    "masterSno": 798,
     "batchSno": 117,
     "rollNo": "24951A1282",
     "name": "KARRA SAI CHOUHAN",
@@ -7191,7 +7182,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 800,
+    "masterSno": 799,
     "batchSno": 118,
     "rollNo": "24951A1284",
     "name": "KOWLAMPET SAIDHEERAJ",
@@ -7200,7 +7191,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 801,
+    "masterSno": 800,
     "batchSno": 119,
     "rollNo": "24951A1285",
     "name": "P SAI JASWANTH",
@@ -7209,7 +7200,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 802,
+    "masterSno": 801,
     "batchSno": 120,
     "rollNo": "24951A1286",
     "name": "GUDLA SAITEJA",
@@ -7218,7 +7209,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 803,
+    "masterSno": 802,
     "batchSno": 121,
     "rollNo": "24951A1292",
     "name": "CHOPPADANDI SATHWIK",
@@ -7227,7 +7218,7 @@
     "batch": "B3"
   },
   {
-    "masterSno": 804,
+    "masterSno": 803,
     "batchSno": 1,
     "rollNo": "24951A6601",
     "name": "CHINTHAKUNTA ABHIGNA",
@@ -7236,7 +7227,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 805,
+    "masterSno": 804,
     "batchSno": 2,
     "rollNo": "24951A6612",
     "name": "THOTAMALLA AKHIL",
@@ -7245,7 +7236,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 806,
+    "masterSno": 805,
     "batchSno": 3,
     "rollNo": "24951A6614",
     "name": "GUNTOJU AKSHAY",
@@ -7254,7 +7245,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 807,
+    "masterSno": 806,
     "batchSno": 4,
     "rollNo": "24951A6615",
     "name": "PODILA AKSHITH",
@@ -7263,7 +7254,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 808,
+    "masterSno": 807,
     "batchSno": 5,
     "rollNo": "24951A6617",
     "name": "ANJALI KUMARI KHAIRWAR",
@@ -7272,7 +7263,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 809,
+    "masterSno": 808,
     "batchSno": 6,
     "rollNo": "24951A6621",
     "name": "CHIRLA ASHWITHA",
@@ -7281,7 +7272,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 810,
+    "masterSno": 809,
     "batchSno": 7,
     "rollNo": "24951A6626",
     "name": "MUNTHA BHARGAV",
@@ -7290,7 +7281,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 811,
+    "masterSno": 810,
     "batchSno": 8,
     "rollNo": "24951A6628",
     "name": "DANTIKE BHUMIKA",
@@ -7299,7 +7290,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 812,
+    "masterSno": 811,
     "batchSno": 9,
     "rollNo": "24951A6632",
     "name": "MOOD CHARAN",
@@ -7308,7 +7299,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 813,
+    "masterSno": 812,
     "batchSno": 10,
     "rollNo": "24951A6645",
     "name": "NUTHULA GOUTHAMI SRI",
@@ -7317,7 +7308,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 814,
+    "masterSno": 813,
     "batchSno": 11,
     "rollNo": "24951A6646",
     "name": "NEELAM HARINI",
@@ -7326,7 +7317,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 815,
+    "masterSno": 814,
     "batchSno": 12,
     "rollNo": "24951A6609",
     "name": "AQEEB AHEMAD MASROOR",
@@ -7335,7 +7326,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 816,
+    "masterSno": 815,
     "batchSno": 13,
     "rollNo": "24951A6647",
     "name": "BADDAM HARINI REDDY",
@@ -7344,7 +7335,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 817,
+    "masterSno": 816,
     "batchSno": 14,
     "rollNo": "24951A6648",
     "name": "KATKAM HARSHAVARDHAN",
@@ -7353,7 +7344,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 818,
+    "masterSno": 817,
     "batchSno": 15,
     "rollNo": "24951A6654",
     "name": "PALLEPATI HEMANTH KUMAR",
@@ -7362,7 +7353,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 819,
+    "masterSno": 818,
     "batchSno": 16,
     "rollNo": "24951A6655",
     "name": "RAMTENKI HIMANSHU",
@@ -7371,7 +7362,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 820,
+    "masterSno": 819,
     "batchSno": 17,
     "rollNo": "24951A6656",
     "name": "GOLI HITESH SAISATHVIK",
@@ -7380,7 +7371,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 821,
+    "masterSno": 820,
     "batchSno": 18,
     "rollNo": "24951A6657",
     "name": "P S JAGRUTH PRANAV",
@@ -7389,7 +7380,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 822,
+    "masterSno": 821,
     "batchSno": 19,
     "rollNo": "24951A6669",
     "name": "VATTI MARY JYOTHSNA",
@@ -7398,7 +7389,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 823,
+    "masterSno": 822,
     "batchSno": 20,
     "rollNo": "24951A6677",
     "name": "BANDI KOUSHIK",
@@ -7407,7 +7398,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 824,
+    "masterSno": 823,
     "batchSno": 21,
     "rollNo": "24951A6679",
     "name": "DANTU KRISHNA CHAITANYA",
@@ -7416,7 +7407,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 825,
+    "masterSno": 824,
     "batchSno": 22,
     "rollNo": "24951A6683",
     "name": "CHAKALI LAKSHMI NARASIMHA",
@@ -7425,7 +7416,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 826,
+    "masterSno": 825,
     "batchSno": 23,
     "rollNo": "24951A6684",
     "name": "KOTHAPALLI LAKSHMI NIRANJAN",
@@ -7434,7 +7425,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 827,
+    "masterSno": 826,
     "batchSno": 24,
     "rollNo": "24951A6688",
     "name": "PONNADA LAXMI NARASIMHA NITHISH",
@@ -7443,7 +7434,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 828,
+    "masterSno": 827,
     "batchSno": 25,
     "rollNo": "24951A6690",
     "name": "GUNDA MAHANTH",
@@ -7452,7 +7443,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 829,
+    "masterSno": 828,
     "batchSno": 26,
     "rollNo": "24951A6691",
     "name": "KAIRAMKONDA MAHARSHI NETHA",
@@ -7461,7 +7452,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 830,
+    "masterSno": 829,
     "batchSno": 27,
     "rollNo": "24951A6692",
     "name": "CHIKKUDU MANASA",
@@ -7470,7 +7461,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 831,
+    "masterSno": 830,
     "batchSno": 28,
     "rollNo": "24951A6696",
     "name": "NAKKA MANOBHI RAM GOUD",
@@ -7479,7 +7470,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 832,
+    "masterSno": 831,
     "batchSno": 29,
     "rollNo": "24951A6697",
     "name": "KUMMARI MANOGNA",
@@ -7488,7 +7479,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 833,
+    "masterSno": 832,
     "batchSno": 30,
     "rollNo": "24951A66A3",
     "name": "THIRUPATHI MEGHANA",
@@ -7497,7 +7488,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 834,
+    "masterSno": 833,
     "batchSno": 31,
     "rollNo": "24951A66A9",
     "name": "NAGA SAKETH RAM PEDAPROLU",
@@ -7506,7 +7497,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 835,
+    "masterSno": 834,
     "batchSno": 32,
     "rollNo": "24951A66B4",
     "name": "CHITTA NAVANEET REDDY",
@@ -7515,7 +7506,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 836,
+    "masterSno": 835,
     "batchSno": 33,
     "rollNo": "24951A66B8",
     "name": "PALTHYA NEHA",
@@ -7524,7 +7515,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 837,
+    "masterSno": 836,
     "batchSno": 34,
     "rollNo": "24951A66C1",
     "name": "NIKHIL PASUPULA",
@@ -7533,7 +7524,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 838,
+    "masterSno": 837,
     "batchSno": 35,
     "rollNo": "24951A66C3",
     "name": "KODARAPU NIKITHA",
@@ -7542,7 +7533,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 839,
+    "masterSno": 838,
     "batchSno": 36,
     "rollNo": "24951A66D2",
     "name": "SEELAM PAVITRA",
@@ -7551,7 +7542,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 840,
+    "masterSno": 839,
     "batchSno": 37,
     "rollNo": "24951A66D4",
     "name": "THAKILDAR POOJA",
@@ -7560,7 +7551,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 841,
+    "masterSno": 840,
     "batchSno": 38,
     "rollNo": "24951A66D5",
     "name": "MEKALA PRANAV",
@@ -7569,7 +7560,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 842,
+    "masterSno": 841,
     "batchSno": 39,
     "rollNo": "24951A66D7",
     "name": "BAGU PRASANNA",
@@ -7578,7 +7569,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 843,
+    "masterSno": 842,
     "batchSno": 40,
     "rollNo": "24951A66E5",
     "name": "MANDHA RAHUL",
@@ -7587,7 +7578,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 844,
+    "masterSno": 843,
     "batchSno": 41,
     "rollNo": "24951A66F1",
     "name": "RAVI VINAYKRANTH REDDY",
@@ -7596,7 +7587,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 845,
+    "masterSno": 844,
     "batchSno": 42,
     "rollNo": "24951A66F4",
     "name": "JALASRI REVANTH KUMAR",
@@ -7605,7 +7596,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 846,
+    "masterSno": 845,
     "batchSno": 43,
     "rollNo": "24951A66G1",
     "name": "GAJJALA RUPA SREE",
@@ -7614,7 +7605,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 847,
+    "masterSno": 846,
     "batchSno": 44,
     "rollNo": "24951A66G4",
     "name": "UMMADI SACHIN REDDY",
@@ -7623,7 +7614,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 848,
+    "masterSno": 847,
     "batchSno": 45,
     "rollNo": "24951A66G5",
     "name": "RACHAMALLA SADHVI",
@@ -7632,7 +7623,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 849,
+    "masterSno": 848,
     "batchSno": 46,
     "rollNo": "24951A66G7",
     "name": "SANGEM SAI CHARAN",
@@ -7641,7 +7632,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 850,
+    "masterSno": 849,
     "batchSno": 47,
     "rollNo": "24951A66G9",
     "name": "CHEETI SAI SASHWIKA",
@@ -7650,7 +7641,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 851,
+    "masterSno": 850,
     "batchSno": 48,
     "rollNo": "24951A66H1",
     "name": "MUNNURU SAI HAREEKA",
@@ -7659,7 +7650,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 852,
+    "masterSno": 851,
     "batchSno": 49,
     "rollNo": "24951A66H3",
     "name": "POTHOJU SAI KEERTHI",
@@ -7668,7 +7659,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 853,
+    "masterSno": 852,
     "batchSno": 50,
     "rollNo": "24951A66H6",
     "name": "BANALA SAI RISHIKA",
@@ -7677,7 +7668,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 854,
+    "masterSno": 853,
     "batchSno": 51,
     "rollNo": "24951A66H7",
     "name": "CHELLURI SAI SRAVANTHI",
@@ -7686,7 +7677,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 855,
+    "masterSno": 854,
     "batchSno": 52,
     "rollNo": "24951A66J0",
     "name": "YERADESHI SANDEEP KUMAR",
@@ -7695,7 +7686,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 856,
+    "masterSno": 855,
     "batchSno": 53,
     "rollNo": "24951A66J2",
     "name": "KONETI SANNIHITH",
@@ -7704,7 +7695,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 857,
+    "masterSno": 856,
     "batchSno": 54,
     "rollNo": "24951A66J6",
     "name": "SARAH ANN JACOB",
@@ -7713,7 +7704,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 858,
+    "masterSno": 857,
     "batchSno": 55,
     "rollNo": "24951A66J8",
     "name": "CHILUKAMARI SARIKA",
@@ -7722,7 +7713,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 859,
+    "masterSno": 858,
     "batchSno": 56,
     "rollNo": "24951A66K0",
     "name": "GORANTLA SATHWIKA",
@@ -7731,7 +7722,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 860,
+    "masterSno": 859,
     "batchSno": 57,
     "rollNo": "24951A66K1",
     "name": "SURAGANI SATHWIK",
@@ -7740,7 +7731,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 861,
+    "masterSno": 860,
     "batchSno": 58,
     "rollNo": "24951A66K2",
     "name": "SETHVIKA SAI BONTHU",
@@ -7749,7 +7740,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 862,
+    "masterSno": 861,
     "batchSno": 59,
     "rollNo": "24951A66K3",
     "name": "SHAIK MOHAMMAD HAMZA",
@@ -7758,7 +7749,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 863,
+    "masterSno": 862,
     "batchSno": 60,
     "rollNo": "24951A66K5",
     "name": "SHAIK YAKUB PASHA",
@@ -7767,7 +7758,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 864,
+    "masterSno": 863,
     "batchSno": 61,
     "rollNo": "24951A66K6",
     "name": "PASARAM SHANMUKHA SAI",
@@ -7776,7 +7767,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 865,
+    "masterSno": 864,
     "batchSno": 62,
     "rollNo": "24951A66K7",
     "name": "KORRA SHARATH",
@@ -7785,7 +7776,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 866,
+    "masterSno": 865,
     "batchSno": 63,
     "rollNo": "24951A66L8",
     "name": "KEMBURU SHREYA SRI",
@@ -7794,7 +7785,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 867,
+    "masterSno": 866,
     "batchSno": 64,
     "rollNo": "24951A66N2",
     "name": "JAKKULA SRIVANI",
@@ -7803,7 +7794,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 868,
+    "masterSno": 867,
     "batchSno": 65,
     "rollNo": "24951A66P2",
     "name": "A THARUN",
@@ -7812,7 +7803,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 869,
+    "masterSno": 868,
     "batchSno": 66,
     "rollNo": "24951A66Q4",
     "name": "AKKALA VIKAS",
@@ -7821,7 +7812,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 870,
+    "masterSno": 869,
     "batchSno": 67,
     "rollNo": "24951A66Q7",
     "name": "RAMAGIRI VISHAL",
@@ -7830,7 +7821,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 871,
+    "masterSno": 870,
     "batchSno": 68,
     "rollNo": "24951A66R0",
     "name": "KOMURAVELLI VISHNUPRIYA",
@@ -7839,7 +7830,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 872,
+    "masterSno": 871,
     "batchSno": 69,
     "rollNo": "24951A66R3",
     "name": "KOMARAVELLY VYSHNAVI",
@@ -7848,7 +7839,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 873,
+    "masterSno": 872,
     "batchSno": 70,
     "rollNo": "24951A66R5",
     "name": "CHITTIBOMMA YASASWI SAINADH",
@@ -7857,7 +7848,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 874,
+    "masterSno": 873,
     "batchSno": 71,
     "rollNo": "24951A66R6",
     "name": "AGUTHU YASHWANTH REDDY",
@@ -7866,7 +7857,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 875,
+    "masterSno": 874,
     "batchSno": 72,
     "rollNo": "25955A6615",
     "name": "BIJIGA PRATHYUSHA",
@@ -7875,7 +7866,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 876,
+    "masterSno": 875,
     "batchSno": 73,
     "rollNo": "25955A6621",
     "name": "DHARSHANAM SAI DURGA",
@@ -7884,7 +7875,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 877,
+    "masterSno": 876,
     "batchSno": 74,
     "rollNo": "24951A66M2",
     "name": "VARALAPASULA SOWSHEEL",
@@ -7893,7 +7884,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 878,
+    "masterSno": 877,
     "batchSno": 75,
     "rollNo": "24951A66F7",
     "name": "K. RISHITHA SREE",
@@ -7902,7 +7893,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 879,
+    "masterSno": 878,
     "batchSno": 76,
     "rollNo": "24951A66F5",
     "name": "ADLA REVANTH REDDY",
@@ -7911,7 +7902,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 880,
+    "masterSno": 879,
     "batchSno": 77,
     "rollNo": "23951A6241",
     "name": "HUMERA SANIYA",
@@ -7920,7 +7911,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 881,
+    "masterSno": 880,
     "batchSno": 78,
     "rollNo": "24951A6705",
     "name": "SIRIMALLA AISHWARYA",
@@ -7929,7 +7920,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 882,
+    "masterSno": 881,
     "batchSno": 79,
     "rollNo": "24951A6711",
     "name": "Malladi Charishma Sri",
@@ -7938,7 +7929,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 883,
+    "masterSno": 882,
     "batchSno": 80,
     "rollNo": "24951A6713",
     "name": "RANGA DEEPTHI SREE",
@@ -7947,7 +7938,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 884,
+    "masterSno": 883,
     "batchSno": 81,
     "rollNo": "24951A6715",
     "name": "MADASU GNANAVI",
@@ -7956,7 +7947,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 885,
+    "masterSno": 884,
     "batchSno": 82,
     "rollNo": "24951A6719",
     "name": "BURKALA HARSHITHA YADAV",
@@ -7965,7 +7956,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 886,
+    "masterSno": 885,
     "batchSno": 83,
     "rollNo": "24951A6720",
     "name": "KANDELA ISHA",
@@ -7974,7 +7965,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 887,
+    "masterSno": 886,
     "batchSno": 84,
     "rollNo": "24951A6722",
     "name": "KALLEM JAYANTH",
@@ -7983,7 +7974,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 888,
+    "masterSno": 887,
     "batchSno": 85,
     "rollNo": "24951A6726",
     "name": "MANCHIKATLA KEERTHANA",
@@ -7992,7 +7983,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 889,
+    "masterSno": 888,
     "batchSno": 86,
     "rollNo": "24951A6728",
     "name": "MEESALA LAKSHMI NAGA SAI",
@@ -8001,7 +7992,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 890,
+    "masterSno": 889,
     "batchSno": 87,
     "rollNo": "24951A6729",
     "name": "BURUGUPALLY MADHAV",
@@ -8010,7 +8001,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 891,
+    "masterSno": 890,
     "batchSno": 88,
     "rollNo": "24951A6738",
     "name": "HOTKAR NAVEEN",
@@ -8019,7 +8010,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 892,
+    "masterSno": 891,
     "batchSno": 89,
     "rollNo": "24951A6740",
     "name": "CHILUKURI NEHAL GOUD",
@@ -8028,7 +8019,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 893,
+    "masterSno": 892,
     "batchSno": 90,
     "rollNo": "24951A6741",
     "name": "SINGIREDDY NISHANTH REDDY",
@@ -8037,7 +8028,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 894,
+    "masterSno": 893,
     "batchSno": 91,
     "rollNo": "24951A6742",
     "name": "YERUVA PAVAN TEJA REDDY",
@@ -8046,7 +8037,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 895,
+    "masterSno": 894,
     "batchSno": 92,
     "rollNo": "24951A6746",
     "name": "KATRAGADDA RENUSRI LALITHA",
@@ -8055,7 +8046,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 896,
+    "masterSno": 895,
     "batchSno": 93,
     "rollNo": "24951A6747",
     "name": "GADADASU ROHITH VYKUNTA SRIRAM",
@@ -8064,7 +8055,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 897,
+    "masterSno": 896,
     "batchSno": 94,
     "rollNo": "24951A6751",
     "name": "KALVALA SHANTHAN",
@@ -8073,7 +8064,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 898,
+    "masterSno": 897,
     "batchSno": 95,
     "rollNo": "24951A6753",
     "name": "SOMU ABHIRAM REDDY",
@@ -8082,7 +8073,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 899,
+    "masterSno": 898,
     "batchSno": 96,
     "rollNo": "24951A6754",
     "name": "MUNNURU SREESHANTH KUMAR",
@@ -8091,7 +8082,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 900,
+    "masterSno": 899,
     "batchSno": 97,
     "rollNo": "24951A6757",
     "name": "AKKUNURI VARSHINI",
@@ -8100,7 +8091,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 901,
+    "masterSno": 900,
     "batchSno": 98,
     "rollNo": "24951A6759",
     "name": "EROLLA VISHALA",
@@ -8109,7 +8100,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 902,
+    "masterSno": 901,
     "batchSno": 99,
     "rollNo": "24951A6760",
     "name": "KODIGANTI VIVEK",
@@ -8118,7 +8109,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 903,
+    "masterSno": 902,
     "batchSno": 100,
     "rollNo": "24951A6761",
     "name": "ADULA VIVEK VARDHAN",
@@ -8127,7 +8118,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 904,
+    "masterSno": 903,
     "batchSno": 101,
     "rollNo": "24951A6762",
     "name": "POTTIPALLI VYSHNAVI",
@@ -8136,7 +8127,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 905,
+    "masterSno": 904,
     "batchSno": 102,
     "rollNo": "24951A6763",
     "name": "KOMMANAPALLY YASHWANTH",
@@ -8145,7 +8136,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 906,
+    "masterSno": 905,
     "batchSno": 103,
     "rollNo": "25955A6705",
     "name": "MULKA MANISAI",
@@ -8154,7 +8145,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 907,
+    "masterSno": 906,
     "batchSno": 104,
     "rollNo": "25955A6706",
     "name": "GUJJU NAGA NANDIKA",
@@ -8163,7 +8154,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 908,
+    "masterSno": 907,
     "batchSno": 105,
     "rollNo": "25955A6707",
     "name": "KAMMARI PRADEEP",
@@ -8172,7 +8163,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 909,
+    "masterSno": 908,
     "batchSno": 106,
     "rollNo": "25955A6708",
     "name": "KANUR VINANKITHA",
@@ -8181,7 +8172,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 910,
+    "masterSno": 909,
     "batchSno": 107,
     "rollNo": "24951A6712",
     "name": "PEMMASANI CHENCHUBHANU PRAKASH",
@@ -8190,7 +8181,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 911,
+    "masterSno": 910,
     "batchSno": 108,
     "rollNo": "24951A1299",
     "name": "KONDAPALLI SIDHARTHA",
@@ -8199,7 +8190,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 912,
+    "masterSno": 911,
     "batchSno": 109,
     "rollNo": "24951A12A0",
     "name": "BATCHU SINDHU GOUTHAM",
@@ -8208,7 +8199,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 913,
+    "masterSno": 912,
     "batchSno": 110,
     "rollNo": "24951A12A1",
     "name": "SINGA REDDY TEJASWINI",
@@ -8217,7 +8208,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 914,
+    "masterSno": 913,
     "batchSno": 111,
     "rollNo": "24951A12A2",
     "name": "BANDARI SIRISHA",
@@ -8226,7 +8217,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 915,
+    "masterSno": 914,
     "batchSno": 112,
     "rollNo": "24951A12A4",
     "name": "KOMMAWAR SNEHIL",
@@ -8235,7 +8226,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 916,
+    "masterSno": 915,
     "batchSno": 113,
     "rollNo": "24951A12B8",
     "name": "LAGISHETTY UDAY KUMAR",
@@ -8244,7 +8235,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 917,
+    "masterSno": 916,
     "batchSno": 114,
     "rollNo": "24951A12C4",
     "name": "PADALA VINAY",
@@ -8253,7 +8244,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 918,
+    "masterSno": 917,
     "batchSno": 115,
     "rollNo": "24951A12C5",
     "name": "PULLURI VISHWANATH GUPTHA",
@@ -8262,7 +8253,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 919,
+    "masterSno": 918,
     "batchSno": 116,
     "rollNo": "24951A12C6",
     "name": "BOMMA YAGNESH",
@@ -8271,7 +8262,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 920,
+    "masterSno": 919,
     "batchSno": 117,
     "rollNo": "25955A1201",
     "name": "KASULA DEEKSHITA",
@@ -8280,7 +8271,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 921,
+    "masterSno": 920,
     "batchSno": 118,
     "rollNo": "25955A1208",
     "name": "THURUMATTI SACHIN",
@@ -8289,7 +8280,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 922,
+    "masterSno": 921,
     "batchSno": 119,
     "rollNo": "25955A1209",
     "name": "RATHOD SANGEETHA",
@@ -8298,7 +8289,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 923,
+    "masterSno": 922,
     "batchSno": 120,
     "rollNo": "25955A1210",
     "name": "VEERABATHINI SATHVIKA",
@@ -8307,7 +8298,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 924,
+    "masterSno": 923,
     "batchSno": 121,
     "rollNo": "25955A1211",
     "name": "CHANDA SHRAVANI",
@@ -8316,7 +8307,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 925,
+    "masterSno": 924,
     "batchSno": 122,
     "rollNo": "25955A1212",
     "name": "BORRA SHRAVYA REDDY",
@@ -8325,7 +8316,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 926,
+    "masterSno": 925,
     "batchSno": 123,
     "rollNo": "25955A1213",
     "name": "BURIDI SRAVANI SANDHYA",
@@ -8334,7 +8325,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 927,
+    "masterSno": 926,
     "batchSno": 124,
     "rollNo": "25955A1207",
     "name": "KALGURI RISHMINI",
@@ -8343,7 +8334,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 928,
+    "masterSno": 927,
     "batchSno": 125,
     "rollNo": "24951A1239",
     "name": "MUKKAGALLA KAVERI",
@@ -8352,7 +8343,7 @@
     "batch": "B4"
   },
   {
-    "masterSno": 929,
+    "masterSno": 928,
     "batchSno": 126,
     "rollNo": "24951A12B2",
     "name": "NAKKA SRIVARDHAN REDDY",

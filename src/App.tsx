@@ -41,6 +41,8 @@ export function App() {
   const [batches, setBatches] = useState<BatchInfo[]>([]);
   const [totalStudents, setTotalStudents] = useState(0);
   const [batchesLoading, setBatchesLoading] = useState(false);
+  const [batchesError, setBatchesError] = useState('');
+  const [rosterVersion, setRosterVersion] = useState(0);
 
   const [showImport, setShowImport] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
@@ -55,12 +57,19 @@ export function App() {
   const loadBatches = useCallback(async () => {
     if (!user) return;
     setBatchesLoading(true);
+    setBatchesError('');
     try {
       const res = await api.getBatches(selectedDate, sessionSlot);
       setBatches(res.batches);
       setTotalStudents(res.totalStudents);
-    } catch {
-      // Errors handled gracefully
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : 'Failed to load batches.';
+      if (/authentication required|sign in|inactive/i.test(msg)) {
+        setUser(null);
+        setSelectedBatch(null);
+      } else {
+        setBatchesError(msg);
+      }
     } finally {
       setBatchesLoading(false);
     }
@@ -129,6 +138,7 @@ export function App() {
             batch={selectedBatch}
             date={selectedDate}
             sessionSlot={sessionSlot}
+            rosterVersion={rosterVersion}
             user={user}
             settings={settings}
             onChangeDate={setSelectedDate}
@@ -143,6 +153,7 @@ export function App() {
             date={selectedDate}
             sessionSlot={sessionSlot}
             loading={batchesLoading}
+            error={batchesError}
             onChangeDate={setSelectedDate}
             onChangeSession={setSessionSlot}
             onRefresh={loadBatches}
@@ -155,6 +166,7 @@ export function App() {
         <ImportModal
           onClose={() => setShowImport(false)}
           onImported={() => {
+            setRosterVersion((v) => v + 1);
             loadBatches();
           }}
         />

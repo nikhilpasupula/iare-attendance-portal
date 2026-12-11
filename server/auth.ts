@@ -70,6 +70,15 @@ export function verifySessionToken(token: string | undefined): FacultySession | 
   }
 }
 
+export function getSessionCookieOptions() {
+  return {
+    httpOnly: true,
+    sameSite: 'lax' as const,
+    secure: process.env.NODE_ENV === 'production' && process.env.ALLOW_INSECURE_COOKIES !== 'true',
+    path: '/',
+  };
+}
+
 export async function requireFacultyAuth(req: Request, res: Response, next: NextFunction): Promise<void> {
   const token = req.cookies?.[SESSION_COOKIE] as string | undefined;
   const session = verifySessionToken(token);
@@ -83,7 +92,7 @@ export async function requireFacultyAuth(req: Request, res: Response, next: Next
     [session.userId]
   );
   if (!user || !user.is_active) {
-    res.clearCookie(SESSION_COOKIE);
+    res.clearCookie(SESSION_COOKIE, getSessionCookieOptions());
     res.status(401).json({ error: 'Faculty account is inactive or no longer exists.' });
     return;
   }

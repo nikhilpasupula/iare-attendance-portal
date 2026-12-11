@@ -1,11 +1,13 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  AlertCircle,
   ArrowLeft,
   Check,
   CheckCheck,
   Download,
   FileSpreadsheet,
   FileText,
+  Info,
   RotateCcw,
   Save,
   Search,
@@ -13,7 +15,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { api } from '../api/client';
-import type { FacultyUser, ReportSettings, StudentAttendanceRow } from '../types';
+import type { AttendanceStatus, FacultyUser, ReportSettings, StudentAttendanceRow } from '../types';
 import { exportAttendanceExcel } from '../utils/excelParser';
 import { formatDisplayDate, generateAttendancePdf, type PdfFilterMode } from '../utils/pdfGenerator';
 
@@ -21,6 +23,7 @@ interface AttendanceSheetViewProps {
   batch: string;
   date: string;
   sessionSlot: 'FN' | 'AN';
+  rosterVersion?: number;
   user: FacultyUser;
   settings: ReportSettings;
   onChangeDate: (date: string) => void;
@@ -33,6 +36,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
   batch,
   date,
   sessionSlot,
+  rosterVersion = 0,
   user,
   settings,
   onChangeDate,
@@ -56,12 +60,19 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
   const [statusFilter, setStatusFilter] = useState<'ALL' | 'P' | 'A' | 'UNMARKED'>('ALL');
   const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
 
+  const loadSeqRef = useRef(0);
+
   const loadBatch = async () => {
+    const seq = ++loadSeqRef.current;
     setLoading(true);
     setError('');
     setBannerMsg('');
+    setStudents([]);
+    setSavedMeta(null);
+    setHasUnsavedChanges(false);
     try {
       const data = await api.getBatchStudents(batch, date, sessionSlot);
+      if (seq !== loadSeqRef.current) return;
       setStudents(data.students);
       setSavedMeta(
         data.savedSession
@@ -70,16 +81,41 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
       );
       setHasUnsavedChanges(false);
     } catch (err) {
+      if (seq !== loadSeqRef.current) return;
       setError(err instanceof Error ? err.message : 'Failed to load batch students.');
     } finally {
-      setLoading(false);
+      if (seq === loadSeqRef.current) {
+        setLoading(false);
+      }
     }
   };
 
   useEffect(() => {
+    setSearch('');
+    setBranchFilter('ALL');
+    setPatFilter('ALL');
+    setStatusFilter('ALL');
+  }, [batch]);
+
+  useEffect(() => {
     loadBatch();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [batch, date, sessionSlot]);
+  }, [batch, date, sessionSlot, rosterVersion]);
+
+  useEffect(() => {
+    if (!hasUnsavedChanges) return;
+    const handleBeforeUnload = (e: BeforeUnloadEvent) => {
+      e.preventDefault();
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
+  }, [hasUnsavedChanges]);
+
+  const confirmDiscardIfNeeded = (actionLabel: string): boolean => {
+    if (!hasUnsavedChanges) return true;
+    return window.confirm(`You have unsaved attendance changes for Batch ${batch}. Discard changes and ${actionLabel}?`);
+  };
 
   const branches = useMemo(() => {
     return Array.from(new Set(students.map((s) => s.branch))).sort();
@@ -111,9 +147,10 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
     });
   }, [students, search, branchFilter, patFilter, statusFilter]);
 
-  const setStudentStatus = (id: number, status: 'P' | 'A') => {
+  const setStudentStatus = (id: number, status: AttendanceStatus) => {
     setStudents((prev) => prev.map((s) => (s.id === id ? { ...s, status } : s)));
     setHasUnsavedChanges(true);
+    setError('');
     setBannerMsg('');
   };
 
@@ -122,15 +159,22 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
     setHasUnsavedChanges(true);
   };
 
-  const applyBulk = (targetStatus: 'P' | 'A' | null, onlyFiltered = false) => {
+  const applyBulk = (targetStatus: AttendanceStatus, onlyFiltered = false, onlyUnmarked = false) => {
+    if (targetStatus === null && counts.present + counts.absent > 0) {
+      if (!window.confirm('Reset all marked Present/Absent statuses in this sheet back to Unmarked?')) {
+        return;
+      }
+    }
     const filteredIds = new Set(filteredStudents.map((s) => s.id));
     setStudents((prev) =>
       prev.map((s) => {
         if (onlyFiltered && !filteredIds.has(s.id)) return s;
+        if (onlyUnmarked && s.status !== null) return s;
         return { ...s, status: targetStatus };
       })
     );
     setHasUnsavedChanges(true);
+    setError('');
     setBannerMsg('');
   };
 
@@ -146,7 +190,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
 
     const unmarkedCount = nextStudents.filter((s) => s.status === null).length;
     if (unmarkedCount > 0) {
-      setError(`${unmarkedCount} student(s) are still unmarked. Mark all students Present/Absent or use the quick-fill buttons.`);
+      setError(`${unmarkedCount} student(s) are still unmarked. Mark all students Present/Absent or fill remaining unmarked students.`);
       return;
     }
 
@@ -195,15 +239,41 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
     });
   };
 
+  const handleDownloadExcel = () => {
+    setError('');
+    if (counts.present + counts.absent === 0) {
+      setError('Please mark attendance before exporting to Excel.');
+      return;
+    }
+    exportAttendanceExcel({
+      batch,
+      date,
+      sessionSlot,
+      students,
+      settings,
+      mode: 'all',
+    });
+  };
+
+  const reviewUnmarked = () => {
+    setSearch('');
+    setBranchFilter('ALL');
+    setPatFilter('ALL');
+    setStatusFilter('UNMARKED');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 pb-28 space-y-4">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 pb-48 sm:pb-32 space-y-4">
       {/* Top Batch Header Card */}
       <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div className="flex items-start sm:items-center gap-3">
             <button
               type="button"
-              onClick={onBack}
+              onClick={() => {
+                if (confirmDiscardIfNeeded('go back to all batches')) onBack();
+              }}
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-700 transition cursor-pointer shrink-0"
             >
               <ArrowLeft className="w-4 h-4" />
@@ -242,13 +312,23 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
             <input
               type="date"
               value={date}
-              onChange={(e) => onChangeDate(e.target.value)}
+              onChange={(e) => {
+                const next = e.target.value;
+                if (!next || next === date) return;
+                if (confirmDiscardIfNeeded(`switch date to ${formatDisplayDate(next)}`)) {
+                  onChangeDate(next);
+                }
+              }}
               className="px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-sm font-medium text-slate-800"
             />
             <div className="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
               <button
                 type="button"
-                onClick={() => onChangeSession('FN')}
+                onClick={() => {
+                  if (sessionSlot !== 'FN' && confirmDiscardIfNeeded('switch to FN session')) {
+                    onChangeSession('FN');
+                  }
+                }}
                 className={`px-3 py-1 rounded-lg text-xs font-bold cursor-pointer ${
                   sessionSlot === 'FN' ? 'bg-[#0f2942] text-white' : 'text-slate-600'
                 }`}
@@ -257,7 +337,11 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
               </button>
               <button
                 type="button"
-                onClick={() => onChangeSession('AN')}
+                onClick={() => {
+                  if (sessionSlot !== 'AN' && confirmDiscardIfNeeded('switch to AN session')) {
+                    onChangeSession('AN');
+                  }
+                }}
                 className={`px-3 py-1 rounded-lg text-xs font-bold cursor-pointer ${
                   sessionSlot === 'AN' ? 'bg-[#0f2942] text-white' : 'text-slate-600'
                 }`}
@@ -293,18 +377,34 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
         </div>
       </div>
 
+      {/* Saved Session Notice (when editing an existing saved record) */}
+      {savedMeta && !hasUnsavedChanges && !bannerMsg && !loading && (
+        <div className="p-3 rounded-xl bg-blue-50 border border-blue-200 text-blue-900 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <Info className="w-4 h-4 text-blue-600 shrink-0" />
+            <span>
+              Loaded previously saved attendance for <strong>{formatDisplayDate(date)} ({sessionSlot})</strong> — marked by{' '}
+              <strong>{savedMeta.markedByName}</strong>. Edit any row or click <strong>Reset All</strong> to take fresh attendance.
+            </span>
+          </div>
+        </div>
+      )}
+
       {/* Notifications */}
       {error && (
-        <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-medium flex items-center justify-between gap-3">
-          <span>{error}</span>
+        <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-medium flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <AlertCircle className="w-4 h-4 text-rose-600 shrink-0" />
+            <span>{error}</span>
+          </div>
           {counts.unmarked > 0 && counts.unmarked < counts.total && (
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
               <button
                 type="button"
-                onClick={() => handleSave('A')}
-                className="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-xs font-semibold cursor-pointer"
+                onClick={reviewUnmarked}
+                className="px-2.5 py-1 rounded-lg bg-white border border-rose-300 text-rose-700 text-xs font-semibold cursor-pointer"
               >
-                Mark Unmarked Absent &amp; Save
+                Show Unmarked ({counts.unmarked})
               </button>
               <button
                 type="button"
@@ -312,6 +412,13 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
                 className="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-semibold cursor-pointer"
               >
                 Mark Unmarked Present &amp; Save
+              </button>
+              <button
+                type="button"
+                onClick={() => handleSave('A')}
+                className="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-xs font-semibold cursor-pointer"
+              >
+                Mark Unmarked Absent &amp; Save
               </button>
             </div>
           )}
@@ -407,7 +514,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
             <span className="text-xs font-semibold text-slate-500 mr-1">Quick Mark:</span>
             <button
               type="button"
-              onClick={() => applyBulk('P', true)}
+              onClick={() => applyBulk('P', true, false)}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold transition cursor-pointer"
             >
               <Check className="w-3.5 h-3.5" />
@@ -415,15 +522,37 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
             </button>
             <button
               type="button"
-              onClick={() => applyBulk('A', true)}
+              onClick={() => applyBulk('A', true, false)}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-200 text-xs font-semibold transition cursor-pointer"
             >
               <X className="w-3.5 h-3.5" />
               Mark {filteredStudents.length === students.length ? 'All' : 'Filtered'} Absent
             </button>
+            {counts.unmarked > 0 && counts.unmarked < counts.total && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => applyBulk('P', false, true)}
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-semibold transition cursor-pointer"
+                  title="Keep already marked students unchanged and mark only unmarked students Present"
+                >
+                  <CheckCheck className="w-3.5 h-3.5" />
+                  Fill Unmarked Present ({counts.unmarked})
+                </button>
+                <button
+                  type="button"
+                  onClick={() => applyBulk('A', false, true)}
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-800 border border-orange-200 text-xs font-semibold transition cursor-pointer"
+                  title="Keep already marked students unchanged and mark only unmarked students Absent"
+                >
+                  <XCircle className="w-3.5 h-3.5" />
+                  Fill Unmarked Absent ({counts.unmarked})
+                </button>
+              </>
+            )}
             <button
               type="button"
-              onClick={() => applyBulk(null, false)}
+              onClick={() => applyBulk(null, false, false)}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200 text-xs font-semibold transition cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
@@ -451,7 +580,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
                   <th className="py-3 px-3">Name of the Student</th>
                   <th className="py-3 px-3 w-32">Branch</th>
                   <th className="py-3 px-3 w-24 text-center">Pat Batch</th>
-                  <th className="py-3 px-3 w-48 text-center">Attendance</th>
+                  <th className="py-3 px-3 w-56 text-center">Attendance</th>
                   <th className="py-3 px-3 w-44">Remarks</th>
                 </tr>
               </thead>
@@ -484,7 +613,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
                         </span>
                       </td>
                       <td className="py-2.5 px-3">
-                        <div className="flex items-center justify-center gap-1.5">
+                        <div className="flex items-center justify-center gap-2.5">
                           <button
                             type="button"
                             onClick={() => setStudentStatus(student.id, 'P')}
@@ -508,6 +637,20 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
                           >
                             <XCircle className="w-3.5 h-3.5" />
                             Absent
+                          </button>
+                          <button
+                            type="button"
+                            disabled={student.status === null}
+                            onClick={() => setStudentStatus(student.id, null)}
+                            title="Clear / Unmark this student"
+                            className={`p-1.5 rounded-lg border text-xs transition ${
+                              student.status !== null
+                                ? 'border-slate-200 text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer'
+                                : 'border-transparent text-transparent pointer-events-none'
+                            }`}
+                            aria-label={`Unmark ${student.rollNo}`}
+                          >
+                            <RotateCcw className="w-3.5 h-3.5" />
                           </button>
                         </div>
                       </td>
@@ -538,6 +681,42 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
 
       {/* Sticky Bottom Action & PDF Export Bar */}
       <div className="fixed bottom-0 left-0 right-0 z-20 bg-white/95 backdrop-blur border-t border-slate-200 shadow-[0_-4px_20px_rgba(15,23,42,0.08)]">
+        {error && (
+          <div className="bg-rose-50 border-b border-rose-200 px-4 sm:px-6 py-2">
+            <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs text-rose-800 font-medium">
+              <span className="inline-flex items-center gap-1.5">
+                <AlertCircle className="w-3.5 h-3.5 text-rose-600 shrink-0" />
+                {error}
+              </span>
+              {counts.unmarked > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={reviewUnmarked}
+                    className="px-2.5 py-1 rounded-md bg-white border border-rose-300 text-rose-700 font-semibold cursor-pointer"
+                  >
+                    Review Unmarked ({counts.unmarked})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleSave('P')}
+                    className="px-2.5 py-1 rounded-md bg-emerald-600 text-white font-semibold cursor-pointer"
+                  >
+                    Mark Unmarked Present &amp; Save
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleSave('A')}
+                    className="px-2.5 py-1 rounded-md bg-rose-600 text-white font-semibold cursor-pointer"
+                  >
+                    Mark Unmarked Absent &amp; Save
+                  </button>
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 text-xs text-slate-600">
             <span className="font-bold text-slate-900">Batch {batch}</span>
@@ -579,16 +758,7 @@ export const AttendanceSheetView: React.FC<AttendanceSheetViewProps> = ({
 
             <button
               type="button"
-              onClick={() =>
-                exportAttendanceExcel({
-                  batch,
-                  date,
-                  sessionSlot,
-                  students,
-                  settings,
-                  mode: 'all',
-                })
-              }
+              onClick={handleDownloadExcel}
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer"
             >
               <FileSpreadsheet className="w-3.5 h-3.5 text-emerald-700" />

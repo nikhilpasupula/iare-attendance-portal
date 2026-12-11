@@ -15,6 +15,7 @@ interface BatchGridViewProps {
   date: string;
   sessionSlot: 'FN' | 'AN';
   loading: boolean;
+  error?: string;
   onChangeDate: (date: string) => void;
   onChangeSession: (slot: 'FN' | 'AN') => void;
   onRefresh: () => void;
@@ -27,6 +28,7 @@ export const BatchGridView: React.FC<BatchGridViewProps> = ({
   date,
   sessionSlot,
   loading,
+  error,
   onChangeDate,
   onChangeSession,
   onRefresh,
@@ -230,6 +232,25 @@ export const BatchGridView: React.FC<BatchGridViewProps> = ({
       </div>
 
       {/* Group A (A1 - A4) */}
+      {error && (
+        <div className="p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-medium flex items-center justify-between gap-3">
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={onRefresh}
+            className="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold cursor-pointer shrink-0"
+          >
+            Retry
+          </button>
+        </div>
+      )}
+
+      {!loading && !error && batches.length === 0 && (
+        <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center text-sm text-slate-500">
+          No batches loaded yet. Click <strong>Refresh</strong> or import a student roster sheet.
+        </div>
+      )}
+
       <section className="space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="text-sm font-bold uppercase tracking-wider text-slate-600">

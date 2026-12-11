@@ -60,7 +60,7 @@ export const ImportModal: React.FC<ImportModalProps> = ({ onClose, onImported })
 
         <div className="p-6 space-y-4 max-h-[80vh] overflow-y-auto">
           <p className="text-xs text-slate-600 leading-relaxed">
-            All <strong>929 students</strong> (A1–A4 &amp; B1–B4) are already pre-loaded. Use this tool whenever you want to update or replace the roster from a new <code className="bg-slate-100 px-1 py-0.5 rounded">.xlsx</code> or <code className="bg-slate-100 px-1 py-0.5 rounded">.csv</code> sheet (IARE multi-row headers are automatically detected).
+            All <strong>928 students</strong> (A1–A4 &amp; B1–B4) are already pre-loaded. Use this tool whenever you want to update or replace the roster from a new <code className="bg-slate-100 px-1 py-0.5 rounded">.xlsx</code> or <code className="bg-slate-100 px-1 py-0.5 rounded">.csv</code> sheet (IARE multi-row headers are automatically detected).
           </p>
 
           <label className="block border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-2xl p-6 text-center cursor-pointer transition bg-slate-50/60">

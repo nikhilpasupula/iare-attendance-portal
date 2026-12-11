@@ -6,11 +6,21 @@ export const batchesRouter = Router();
 
 const BATCH_ORDER = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4'];
 
+function getTodayIstIso(): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date());
+}
+
 batchesRouter.use(requireFacultyAuth);
 
 batchesRouter.get('/', async (req, res) => {
   try {
-    const date = String(req.query.date || new Date().toISOString().slice(0, 10));
+    const rawDate = String(req.query.date || '').trim();
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : getTodayIstIso();
     const sessionSlot = req.query.session === 'AN' ? 'AN' : 'FN';
     const db = getDb();
 
@@ -100,7 +110,8 @@ batchesRouter.get('/', async (req, res) => {
 batchesRouter.get('/:batch/students', async (req, res) => {
   try {
     const batch = String(req.params.batch || '').trim().toUpperCase();
-    const date = String(req.query.date || new Date().toISOString().slice(0, 10));
+    const rawDate = String(req.query.date || '').trim();
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : getTodayIstIso();
     const sessionSlot = req.query.session === 'AN' ? 'AN' : 'FN';
     const db = getDb();
 
@@ -131,22 +142,27 @@ batchesRouter.get('/:batch/students', async (req, res) => {
       [batch, date, sessionSlot]
     );
 
-    const recordMap = new Map<number, { status: 'P' | 'A'; remarks: string }>();
+    const recordById = new Map<number, { status: 'P' | 'A' | null; remarks: string }>();
+    const recordByRoll = new Map<string, { status: 'P' | 'A' | null; remarks: string }>();
     if (existingSession) {
-      const records = await db.query<{ student_id: number; status: string; remarks: string }>(
-        'SELECT student_id, status, remarks FROM attendance_records WHERE session_id = ?',
+      const records = await db.query<{ student_id: number; roll_no: string; status: string; remarks: string }>(
+        'SELECT student_id, roll_no, status, remarks FROM attendance_records WHERE session_id = ?',
         [existingSession.id]
       );
       for (const r of records) {
-        recordMap.set(Number(r.student_id), {
-          status: r.status === 'A' ? 'A' : 'P',
+        const entry = {
+          status: (r.status === 'A' ? 'A' : r.status === 'P' ? 'P' : null) as 'P' | 'A' | null,
           remarks: r.remarks || '',
-        });
+        };
+        recordById.set(Number(r.student_id), entry);
+        if (r.roll_no) {
+          recordByRoll.set(String(r.roll_no).trim().toUpperCase(), entry);
+        }
       }
     }
 
     const enriched = students.map((s, idx) => {
-      const rec = recordMap.get(Number(s.id));
+      const rec = recordById.get(Number(s.id)) ?? recordByRoll.get(String(s.roll_no).trim().toUpperCase());
       return {
         id: Number(s.id),
         sno: idx + 1,

@@ -43,7 +43,7 @@ export async function seedInitialData(): Promise<void> {
     });
   }
 
-  // 2. Seed 929 students if empty (batched for fast remote PostgreSQL startup)
+  // 2. Seed 928 unique students if empty (batched for fast remote PostgreSQL startup)
   const studentCount = await db.queryOne<{ cnt: number }>('SELECT COUNT(*) AS cnt FROM students');
   if (!studentCount || Number(studentCount.cnt) === 0) {
     await db.transaction(async (tx) => {
@@ -61,6 +61,28 @@ export async function seedInitialData(): Promise<void> {
         );
       }
     });
+  } else {
+    // Clean up any accidental duplicate active (batch, roll_no) rows from earlier seed data
+    const activeStudents = await db.query<{ id: number; batch: string; roll_no: string }>(
+      'SELECT id, batch, roll_no FROM students WHERE is_active = 1 ORDER BY batch_sno ASC, id ASC'
+    );
+    const seenKeys = new Set<string>();
+    const dupIds: number[] = [];
+    for (const s of activeStudents) {
+      const key = `${s.batch}::${s.roll_no}`;
+      if (seenKeys.has(key)) {
+        dupIds.push(Number(s.id));
+      } else {
+        seenKeys.add(key);
+      }
+    }
+    if (dupIds.length > 0) {
+      await db.transaction(async (tx) => {
+        for (const id of dupIds) {
+          await tx.exec('UPDATE students SET is_active = 0 WHERE id = ?', [id]);
+        }
+      });
+    }
   }
 
   // 3. Seed default report settings if missing

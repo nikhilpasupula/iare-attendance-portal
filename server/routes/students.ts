@@ -52,6 +52,7 @@ studentsRouter.post('/import', async (req, res) => {
     }> = [];
 
     const batchCounts: Record<string, number> = {};
+    const seenKeys = new Set<string>();
     for (let i = 0; i < rawList.length; i++) {
       const item = rawList[i];
       const rollNo = String(item.rollNo ?? '').trim().toUpperCase();
@@ -60,9 +61,12 @@ studentsRouter.post('/import', async (req, res) => {
       const patBatch = String(item.patBatch ?? '').trim().toUpperCase() || '-';
       const batch = String(item.batch ?? '').trim().toUpperCase();
       if (!rollNo || !name || !batch) continue;
+      const key = `${batch}::${rollNo}`;
+      if (seenKeys.has(key)) continue;
+      seenKeys.add(key);
       batchCounts[batch] = (batchCounts[batch] || 0) + 1;
       cleaned.push({
-        masterSno: i + 1,
+        masterSno: cleaned.length + 1,
         batchSno: batchCounts[batch],
         rollNo,
         name,
@@ -82,10 +86,17 @@ studentsRouter.post('/import', async (req, res) => {
       if (mode === 'replace') {
         await tx.exec('UPDATE students SET is_active = 0');
       }
-      for (const s of cleaned) {
+      const chunkSize = 100;
+      for (let i = 0; i < cleaned.length; i += chunkSize) {
+        const chunk = cleaned.slice(i, i + chunkSize);
+        const placeholders = chunk.map(() => '(?, ?, ?, ?, ?, ?, ?, 1)').join(', ');
+        const params: Array<string | number> = [];
+        for (const s of chunk) {
+          params.push(s.masterSno, s.batchSno, s.rollNo, s.name, s.branch, s.patBatch, s.batch);
+        }
         await tx.exec(
-          'INSERT INTO students (master_sno, batch_sno, roll_no, name, branch, pat_batch, batch, is_active) VALUES (?, ?, ?, ?, ?, ?, ?, 1)',
-          [s.masterSno, s.batchSno, s.rollNo, s.name, s.branch, s.patBatch, s.batch]
+          `INSERT INTO students (master_sno, batch_sno, roll_no, name, branch, pat_batch, batch, is_active) VALUES ${placeholders}`,
+          params
         );
       }
     });
